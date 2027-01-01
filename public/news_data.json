@@ -1,5 +1,5 @@
 {
-  "lastUpdated": 1798750192647,
+  "lastUpdated": 1798838010300,
   "articles": [
     {
       "sourceName": "NACI, Health Canada",
@@ -40,6 +40,40 @@
         "isPHEIC": false
       },
       "id": "url:wap1c3"
+    },
+    {
+      "sourceName": "HC DPD (Vaccines)",
+      "publisherName": "Health Canada",
+      "sourceType": "api",
+      "category": "Guidance",
+      "title": "Product Monograph Update: ROTARIX",
+      "url": "https://health-products.canada.ca/dpd-bdpp/info.do?lang=en&code=78588",
+      "publishedAt": 1798718400000,
+      "summary": "Health Canada has updated the Drug Product Database for ROTARIX (Active ingredients: ROTAVIRUS VACCINE (RIX4414 STRAIN), LIVE, ORAL, ATTENUATED (HUMAN), DIN: 02300591).",
+      "tags": [
+        "Canada",
+        "Regulatory",
+        "Guideline",
+        "Unclassified",
+        "PH Agency"
+      ],
+      "score": 19.5,
+      "sources": [
+        {
+          "name": "HC DPD (Vaccines)",
+          "category": "Guidance",
+          "type": "api"
+        }
+      ],
+      "canonicalUrl": "https://health-products.canada.ca/dpd-bdpp/info.do?code=78588&lang=en",
+      "normalizedTitle": "Product Monograph Update: ROTARIX",
+      "meta": {
+        "ids": {},
+        "isCanadian": true,
+        "isImportant": true,
+        "isPHEIC": false
+      },
+      "id": "url:pyoknr"
     },
     {
       "sourceName": "NACI, Health Canada",
@@ -228,6 +262,40 @@
       "id": "url:l2mrzu"
     },
     {
+      "sourceName": "Lancet",
+      "publisherName": "The Lancet",
+      "sourceType": "rss",
+      "category": "Epidemiology",
+      "title": "The COLJAP MPOX Investigators Group for “Safety and immunogenicity of the LC16m8 vaccine against mpox during outbreak deployme - The Lancet",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1ZZN0hUYmVlLU5uTUtnV2dZRjhFbVduOU9lX2NSbW9pNE9oQUNpbTlabHBUR1JYeVpTLVJOblJIS3U0Ynl0cmFyUTB2TXBuWjRLLXdIS3k0RV9ZZnB3V25pY2NodG9PSzFXSHBfa0h1YlA4SHlrQU1NdGFxWUxBUVhkY1NqUzNFd00tbzlHTXFsbllyTmpLc2w3MnNzRURFckVpNzR5UTlDZW42TnBHN0dSS2M?oc=5",
+      "publishedAt": 1798586380000,
+      "summary": "The COLJAP MPOX Investigators Group for “Safety and immunogenicity of the LC16m8 vaccine against mpox during outbreak deployme The Lancet",
+      "tags": [
+        "Mpox",
+        "Safety",
+        "Epidemiology",
+        "PHEIC",
+        "English"
+      ],
+      "score": 11.5,
+      "sources": [
+        {
+          "name": "Lancet",
+          "category": "Epidemiology",
+          "type": "rss"
+        }
+      ],
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1ZZN0hUYmVlLU5uTUtnV2dZRjhFbVduOU9lX2NSbW9pNE9oQUNpbTlabHBUR1JYeVpTLVJOblJIS3U0Ynl0cmFyUTB2TXBuWjRLLXdIS3k0RV9ZZnB3V25pY2NodG9PSzFXSHBfa0h1YlA4SHlrQU1NdGFxWUxBUVhkY1NqUzNFd00tbzlHTXFsbllyTmpLc2w3MnNzRURFckVpNzR5UTlDZW42TnBHN0dSS2M?oc=5",
+      "normalizedTitle": "The COLJAP MPOX Investigators Group for “Safety and immunogenicity of the LC16m8 vaccine against mpox during outbreak deployme",
+      "meta": {
+        "ids": {},
+        "isCanadian": false,
+        "isImportant": true,
+        "isPHEIC": true
+      },
+      "id": "url:ua457f"
+    },
+    {
       "sourceName": "CIDRAP",
       "publisherName": "CIDRAP",
       "sourceType": "rss",
@@ -300,73 +368,6 @@
       "id": "pmid:43220103"
     },
     {
-      "sourceName": "BMJ",
-      "publisherName": "Sexually Transmitted Infections Journal",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "Modelling the impact of vaccination and sexual behaviour adaptations on mpox cases in the USA during the 2022 outbreak - Sexually Transmitted Infections Journal",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95Q2ZVVzJZeWJlOG1vQWN2ekxsRm9PemFBYlI3dGtfNkk1c3NyQnZUS3RPeFpKMklHdjFyWVBqRlBmT1ZGQXd0TjNBekwxMHE1aHBRUy1ZODNIa0xGeHpXNkZmVnA?oc=5",
-      "publishedAt": 1797519191000,
-      "summary": "Modelling the impact of vaccination and sexual behaviour adaptations on mpox cases in the USA during the 2022 outbreak Sexually Transmitted Infections Journal",
-      "tags": [
-        "Mpox",
-        "Epidemiology",
-        "PHEIC",
-        "US",
-        "English"
-      ],
-      "score": 6,
-      "sources": [
-        {
-          "name": "BMJ",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95Q2ZVVzJZeWJlOG1vQWN2ekxsRm9PemFBYlI3dGtfNkk1c3NyQnZUS3RPeFpKMklHdjFyWVBqRlBmT1ZGQXd0TjNBekwxMHE1aHBRUy1ZODNIa0xGeHpXNkZmVnA?oc=5",
-      "normalizedTitle": "Modelling the impact of vaccination and sexual behaviour adaptations on mpox cases in the USA during the 2022 outbreak",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": true,
-        "isPHEIC": true
-      },
-      "id": "url:66vemh"
-    },
-    {
-      "sourceName": "CIDRAP",
-      "publisherName": "CIDRAP",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHpabEc5VmR1M3I4OFAybElEM0hMODZTQ0x0aGNWd0k5UnZyWEZ0T2EwNV96SXJQWG5qTTA0Wldyby1mZzRxbm9McE9PQV9wSy1SUm9NeVhyQjF4UUIxc2Jra1VVYU1kNlRCeklUc1F1Z0UtUlVDMXJ0d0lWRjB4WWtxYWVjcDItbGRzRld0dFR1QlRrS294LUV2WFlUUm1sYmJ6UHJnMlBxcURGLVV0VElpZ0NXQQ?oc=5",
-      "publishedAt": 1797840000000,
-      "summary": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available CIDRAP",
-      "tags": [
-        "Epidemiology",
-        "PHEIC",
-        "Unclassified",
-        "English"
-      ],
-      "score": 4,
-      "sources": [
-        {
-          "name": "CIDRAP",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHpabEc5VmR1M3I4OFAybElEM0hMODZTQ0x0aGNWd0k5UnZyWEZ0T2EwNV96SXJQWG5qTTA0Wldyby1mZzRxbm9McE9PQV9wSy1SUm9NeVhyQjF4UUIxc2Jra1VVYU1kNlRCeklUc1F1Z0UtUlVDMXJ0d0lWRjB4WWtxYWVjcDItbGRzRld0dFR1QlRrS294LUV2WFlUUm1sYmJ6UHJnMlBxcURGLVV0VElpZ0NXQQ?oc=5",
-      "normalizedTitle": "WHO director warns huge Ebola outbreak won’t stop until a targeted vaccine is available",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": true,
-        "isPHEIC": true
-      },
-      "id": "url:2knezd"
-    },
-    {
       "sourceName": "PubMed",
       "publisherName": "Am J Case Rep",
       "sourceType": "api",
@@ -434,40 +435,6 @@
         "isPHEIC": true
       },
       "id": "url:6mtwxv"
-    },
-    {
-      "sourceName": "Gavi",
-      "publisherName": "Gavi, the Vaccine Alliance",
-      "sourceType": "rss",
-      "category": "Gavi",
-      "title": "Health workers of all kinds step up amid Bundibugyo disease outbreak in DRC - Gavi, the Vaccine Alliance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFBPWWloUFpPUU9LOVlNR0ljbVdGVVZjSTlvSEJQWDljMG5oekIwNUhrMzBzRUg2NEtTWWJQU1V1MFJ1Q1F3NDNJamhsYWhMNTVfY2NXTUU2Ui1RM0tiS2tCMko0WmM4dGRLNmhsMEZaaVVpRThiS29SUlRiYmNHMWVUVHhORHUwbllRYjVNSGZsWVp0N2RLbVVBWWdHa0NTZUE?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Health workers of all kinds step up amid Bundibugyo disease outbreak in DRC Gavi, the Vaccine Alliance",
-      "tags": [
-        "PHEIC",
-        "International Organization",
-        "Unclassified",
-        "News",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "Gavi",
-          "category": "Gavi",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFBPWWloUFpPUU9LOVlNR0ljbVdGVVZjSTlvSEJQWDljMG5oekIwNUhrMzBzRUg2NEtTWWJQU1V1MFJ1Q1F3NDNJamhsYWhMNTVfY2NXTUU2Ui1RM0tiS2tCMko0WmM4dGRLNmhsMEZaaVVpRThiS29SUlRiYmNHMWVUVHhORHUwbllRYjVNSGZsWVp0N2RLbVVBWWdHa0NTZUE?oc=5",
-      "normalizedTitle": "Health workers of all kinds step up amid Bundibugyo disease outbreak in DRC",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": true,
-        "isPHEIC": true
-      },
-      "id": "url:hs6wn1"
     },
     {
       "sourceName": "PubMed",
@@ -545,7 +512,7 @@
       "category": "BioPharma Dive",
       "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine - BioPharma Dive",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGtSVGJGRFQ0UzF1RGFra281ZU1zc2RZcDlNR3lqQjZKMTExRTVKOC0yaWcyWlhsdmNpSjUzNUdROVo4eXpSRUlaRGVVcWJtMF93YnNQMWxzODB5MlZRZ0o0RnlONnRDSmVNMEpXTjN6SHU4Y2tEcjIwWk1lX1YtVkZ4VjNhQ3pGSTRYdnQyRWRjMkR5SnFZN0pyR3VhUlZqU0Y0QXN4MHpacHFFN0E?oc=5",
-      "publishedAt": 1798033794000,
+      "publishedAt": 1798012800000,
       "summary": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine BioPharma Dive",
       "tags": [
         "Safety",
@@ -672,82 +639,13 @@
       "id": "url:aqp73z"
     },
     {
-      "sourceName": "PubMed",
-      "publisherName": "Vaccines (Basel)",
-      "sourceType": "api",
-      "category": "publication",
-      "title": "Guillain-Barré Syndrome After Respiratory Syncytial Virus Vaccination in Adults: A Systematic Review and Meta-Analysis of Randomised Trials and Post-Licensure Studies.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43239576/",
-      "publishedAt": 1797465600000,
-      "summary": "Authors: Düzgünçınar S. Source: Vaccines (Basel).",
-      "tags": [
-        "RSV",
-        "Regulatory",
-        "Systematic Review",
-        "Study",
-        "PubMed"
-      ],
-      "score": 10,
-      "sources": [
-        {
-          "name": "PubMed",
-          "category": "publication",
-          "type": "api"
-        }
-      ],
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43239576",
-      "normalizedTitle": "Guillain-Barré Syndrome After Respiratory Syncytial Virus Vaccination in Adults: A Systematic Review and Meta-Analysis of Randomised Trials and Post-Licensure Studies.",
-      "meta": {
-        "ids": {
-          "pmid": "43239576"
-        },
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "pmid:43239576"
-    },
-    {
-      "sourceName": "TGA",
-      "publisherName": "Therapeutic Goods Administration (TGA)",
-      "sourceType": "rss",
-      "category": "TGA",
-      "title": "Arexvy (Recombinant Respiratory Syncytial Virus pre-fusion F protein vaccine) - Therapeutic Goods Administration (TGA)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3g1Ymctbm13Q3c4T1RJbjhDSmVxWXhRYjdpOV93TUJyVEo5VlAzR2JGdDNDM21fV2ZoeTZDeXhpdEZjS3lBdUhNb2RFdko0bVRJSTJETmlZQy1tc3RuT3o3Yl9KUC1VVmc4d0tnWmpfZ1NpWFVaS3MzcVNYMEFRVi1rSExBd1lWVGdWMF9yNVBJd2I1N09LTmJDbldDeTNMdExrVEY0UFBGb1FoQTBtMEgzZVdGUQ?oc=5",
-      "publishedAt": 1797464711000,
-      "summary": "Arexvy (Recombinant Respiratory Syncytial Virus pre-fusion F protein vaccine) Therapeutic Goods Administration (TGA)",
-      "tags": [
-        "RSV",
-        "Regulatory",
-        "Asia-Pac",
-        "English"
-      ],
-      "score": 9,
-      "sources": [
-        {
-          "name": "TGA",
-          "category": "TGA",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3g1Ymctbm13Q3c4T1RJbjhDSmVxWXhRYjdpOV93TUJyVEo5VlAzR2JGdDNDM21fV2ZoeTZDeXhpdEZjS3lBdUhNb2RFdko0bVRJSTJETmlZQy1tc3RuT3o3Yl9KUC1VVmc4d0tnWmpfZ1NpWFVaS3MzcVNYMEFRVi1rSExBd1lWVGdWMF9yNVBJd2I1N09LTmJDbldDeTNMdExrVEY0UFBGb1FoQTBtMEgzZVdGUQ?oc=5",
-      "normalizedTitle": "Arexvy (Recombinant Respiratory Syncytial Virus pre-fusion F protein vaccine)",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:s4e0hh"
-    },
-    {
       "sourceName": "JCVI, UKHSA",
       "publisherName": "GOV.UK",
       "sourceType": "rss",
       "category": "JCVI",
       "title": "Vaccine update: issue 380, December 2026 - GOV.UK",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGtIaEpzc1FZNVMzSzJEeDExdDlBcWdGMmtEQnVEdW51cEJ6TmNXOVNYVDlVZWlCdFlNYUFrenlmTWI5N1g0bDJXNDM3ZUZnWkd0Zi1waXU0YjBMcGRZUl9JczNSbHhvbzVwdEdvLWpISmM4VlprY181ZWl4MC1EU2JfU1JneC1qQmFNbTU1Tjdrd3VFUkdzcS1GX0p4RWJEY3ZXRGFnTWV3YUtJZk0zOWxUTHBqT3R4R1dZOQ?oc=5",
-      "publishedAt": 1798041639000,
+      "publishedAt": 1798012800000,
       "summary": "Vaccine update: issue 380, December 2026 GOV.UK",
       "tags": [
         "Regulatory",
@@ -812,40 +710,6 @@
         "isPHEIC": false
       },
       "id": "url:7pu7b4"
-    },
-    {
-      "sourceName": "BMJ",
-      "publisherName": "Journal of Epidemiology and Community Health (JECH)",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "Do people reduce compliance with COVID-19 guidelines following vaccination? A longitudinal analysis of matched UK adults - Journal of Epidemiology and Community Health (JECH)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56RVIyZTVIRXIyaGZ3RmdIeHFrNHF1YkdtSDlnaWRxdWloVkRqMmlwdFJJcU9OalpzQTFhZ0FtdGd5TDN6SnNnOWVSQXRWR2hRZTF3a1ozNHllLWJ4bU1JQw?oc=5",
-      "publishedAt": 1797535011000,
-      "summary": "Do people reduce compliance with COVID-19 guidelines following vaccination? A longitudinal analysis of matched UK adults Journal of Epidemiology and Community Health (JECH)",
-      "tags": [
-        "Guideline",
-        "Epidemiology",
-        "Europe",
-        "Unclassified",
-        "English"
-      ],
-      "score": 8.5,
-      "sources": [
-        {
-          "name": "BMJ",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56RVIyZTVIRXIyaGZ3RmdIeHFrNHF1YkdtSDlnaWRxdWloVkRqMmlwdFJJcU9OalpzQTFhZ0FtdGd5TDN6SnNnOWVSQXRWR2hRZTF3a1ozNHllLWJ4bU1JQw?oc=5",
-      "normalizedTitle": "Do people reduce compliance with COVID-19 guidelines following vaccination? A longitudinal analysis of matched UK adults",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:45957k"
     },
     {
       "sourceName": "CIDRAP",
@@ -945,41 +809,6 @@
         "isPHEIC": false
       },
       "id": "url:6zbuem"
-    },
-    {
-      "sourceName": "PubMed",
-      "publisherName": "Vaccine",
-      "sourceType": "api",
-      "category": "publication",
-      "title": "Safety and immunogenicity evaluation of Vi-DT typhoid conjugate vaccine co-administered with measles-rubella vaccine in children aged 9 to 23 months.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43204959/",
-      "publishedAt": 1801872000000,
-      "summary": "Authors: Windiani IGAT. Source: Vaccine.",
-      "tags": [
-        "Measles",
-        "Safety",
-        "Study",
-        "PubMed"
-      ],
-      "score": 7.5,
-      "sources": [
-        {
-          "name": "PubMed",
-          "category": "publication",
-          "type": "api"
-        }
-      ],
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43204959",
-      "normalizedTitle": "Safety and immunogenicity evaluation of Vi-DT typhoid conjugate vaccine co-administered with measles-rubella vaccine in children aged 9 to 23 months.",
-      "meta": {
-        "ids": {
-          "pmid": "43204959"
-        },
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "pmid:43204959"
     },
     {
       "sourceName": "PubMed",
@@ -1088,41 +917,6 @@
       "id": "pmid:43223821"
     },
     {
-      "sourceName": "PubMed",
-      "publisherName": "Vaccine",
-      "sourceType": "api",
-      "category": "publication",
-      "title": "Cost-effectiveness of respiratory syncytial virus vaccination for older adults: a modelling analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43204958/",
-      "publishedAt": 1801872000000,
-      "summary": "Authors: Oliver VL. Source: Vaccine.",
-      "tags": [
-        "RSV",
-        "Economics",
-        "Study",
-        "PubMed"
-      ],
-      "score": 7,
-      "sources": [
-        {
-          "name": "PubMed",
-          "category": "publication",
-          "type": "api"
-        }
-      ],
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43204958",
-      "normalizedTitle": "Cost-effectiveness of respiratory syncytial virus vaccination for older adults: a modelling analysis.",
-      "meta": {
-        "ids": {
-          "pmid": "43204958"
-        },
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "pmid:43204958"
-    },
-    {
       "sourceName": "WHO",
       "publisherName": "World Health Organization (WHO)",
       "sourceType": "rss",
@@ -1187,39 +981,6 @@
         "isPHEIC": false
       },
       "id": "url:431m2v"
-    },
-    {
-      "sourceName": "EMA",
-      "publisherName": "European Medicines Agency (EMA)",
-      "sourceType": "rss",
-      "category": "EMA",
-      "title": "Capacity and capability for non-interventional vaccine studies in Europe - European Medicines Agency (EMA)",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLXFNY3MyWmNNcTQ0aXBoeUtyal9hMmpQSTZBZWdNeGo5US1obnRNX1RkY3c3QndSbHlvUmpGVGVSV2c2SnRTd0pHYjA3UjVwS3ZPemtoMF83TEx0RTRDSVZ3Ui13a3FyOW9WZTZuN1UzWnBqcFdjUzRjNGVjdGtLVzJVaE5wakZ5THA3Q3lYaWtIUzA2QnY1Z01tVUp3UWU0UUdGMjhiTE9rOW9kUzNtTXV3bHdqTTc0N3hoT2NRNS1OOHJoeWRzeTY1eFpBQXFxNHNCR1FCQmlWZw?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Capacity and capability for non-interventional vaccine studies in Europe European Medicines Agency (EMA)",
-      "tags": [
-        "Regulatory",
-        "Europe",
-        "Unclassified",
-        "English"
-      ],
-      "score": 7,
-      "sources": [
-        {
-          "name": "EMA",
-          "category": "EMA",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLXFNY3MyWmNNcTQ0aXBoeUtyal9hMmpQSTZBZWdNeGo5US1obnRNX1RkY3c3QndSbHlvUmpGVGVSV2c2SnRTd0pHYjA3UjVwS3ZPemtoMF83TEx0RTRDSVZ3Ui13a3FyOW9WZTZuN1UzWnBqcFdjUzRjNGVjdGtLVzJVaE5wakZ5THA3Q3lYaWtIUzA2QnY1Z01tVUp3UWU0UUdGMjhiTE9rOW9kUzNtTXV3bHdqTTc0N3hoT2NRNS1OOHJoeWRzeTY1eFpBQXFxNHNCR1FCQmlWZw?oc=5",
-      "normalizedTitle": "Capacity and capability for non-interventional vaccine studies in Europe",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:95hd28"
     },
     {
       "sourceName": "PubMed",
@@ -1548,38 +1309,6 @@
       "id": "url:t3ac9u"
     },
     {
-      "sourceName": "Nature",
-      "publisherName": "Nature",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "Effect of age at HPV vaccination on incidence and persistence of vaccine-targeted HPV types - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQQUU0OWowNVpVQXlEYzNBZFRTLURIWUZuN2RFSnhuODFmV3lsNTdHUDh6WTQ0aG5fbjJQRmp1V3doMGVUVnJjYlJ6RDBFRC1OR2NKeDNCeVVjNW5jQjVz?oc=5",
-      "publishedAt": 1797951889000,
-      "summary": "Effect of age at HPV vaccination on incidence and persistence of vaccine-targeted HPV types Nature",
-      "tags": [
-        "HPV",
-        "Epidemiology",
-        "English"
-      ],
-      "score": 4.5,
-      "sources": [
-        {
-          "name": "Nature",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQQUU0OWowNVpVQXlEYzNBZFRTLURIWUZuN2RFSnhuODFmV3lsNTdHUDh6WTQ0aG5fbjJQRmp1V3doMGVUVnJjYlJ6RDBFRC1OR2NKeDNCeVVjNW5jQjVz?oc=5",
-      "normalizedTitle": "Effect of age at HPV vaccination on incidence and persistence of vaccine-targeted HPV types",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:n3bn4a"
-    },
-    {
       "sourceName": "BMJ",
       "publisherName": "Archives of Disease in Childhood",
       "sourceType": "rss",
@@ -1644,38 +1373,6 @@
       "id": "url:m9bhmj"
     },
     {
-      "sourceName": "BMJ",
-      "publisherName": "BMJ Open",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "Danish method study on cervical screening in women offered HPV vaccination as girls (Trial23): a study protocol - BMJ Open",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XNzRiS0gtUl84bDJxRjdwWkQ2ckp4N0RmN3BVRk50ZDBLZV91N0QzVFU5cXkwakstSHgwSlNFLUVpLTVDbEZfekU2N285SG1scGNDWWc1aHFxdkNSUzlJZXpBTTVzbFNwTC1Scnh3?oc=5",
-      "publishedAt": 1797519160000,
-      "summary": "Danish method study on cervical screening in women offered HPV vaccination as girls (Trial23): a study protocol BMJ Open",
-      "tags": [
-        "HPV",
-        "Epidemiology",
-        "English"
-      ],
-      "score": 4.5,
-      "sources": [
-        {
-          "name": "BMJ",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XNzRiS0gtUl84bDJxRjdwWkQ2ckp4N0RmN3BVRk50ZDBLZV91N0QzVFU5cXkwakstSHgwSlNFLUVpLTVDbEZfekU2N285SG1scGNDWWc1aHFxdkNSUzlJZXpBTTVzbFNwTC1Scnh3?oc=5",
-      "normalizedTitle": "Danish method study on cervical screening in women offered HPV vaccination as girls (Trial23): a study protocol",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:ro8qzh"
-    },
-    {
       "sourceName": "PubMed",
       "publisherName": "J Gynecol Obstet Hum Reprod",
       "sourceType": "api",
@@ -1709,41 +1406,6 @@
         "isPHEIC": false
       },
       "id": "pmid:43250812"
-    },
-    {
-      "sourceName": "PubMed",
-      "publisherName": "Lancet Respir Med",
-      "sourceType": "api",
-      "category": "publication",
-      "title": "Efficacy and real-world effectiveness of respiratory syncytial virus immunisation strategies in infants and older adults: a rapid living systematic evidence synthesis and meta-analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205423/",
-      "publishedAt": 1797465600000,
-      "summary": "Authors: Wu N. Source: Lancet Respir Med.",
-      "tags": [
-        "RSV",
-        "Systematic Review",
-        "Study",
-        "PubMed"
-      ],
-      "score": 4,
-      "sources": [
-        {
-          "name": "PubMed",
-          "category": "publication",
-          "type": "api"
-        }
-      ],
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205423",
-      "normalizedTitle": "Efficacy and real-world effectiveness of respiratory syncytial virus immunisation strategies in infants and older adults: a rapid living systematic evidence synthesis and meta-analysis.",
-      "meta": {
-        "ids": {
-          "pmid": "43205423"
-        },
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "pmid:43205423"
     },
     {
       "sourceName": "PubMed",
@@ -2108,37 +1770,133 @@
       "id": "url:nvgrdx"
     },
     {
-      "sourceName": "UNICEF",
-      "publisherName": "Unicef",
+      "sourceName": "BMJ",
+      "publisherName": "BMJ Open",
       "sourceType": "rss",
-      "category": "UNICEF",
-      "title": "UNICEF supports measles-rubella vaccination campaign to protect children in Nepal's flood-affected districts - Unicef",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOEJYb1FWMHhIekRKaGMyWjlUbC1GQjNRcVZwYUNZU0IzRk9zOXhNZldYRmhSYkM3RDVFZF9ueTJRU3BtTmkzeFVQU3puVkVJRjczMzVLZTJUQkphaFNKdlphT05jSFlsMjJuall5anZKS1Vsd1lZUkRldWprSnJWNnhvckpGY214dW9hRDJ4empmUTN1S1FIZTREYVVRZmlRWkU3VWIweGpsRExmRE9uTGN3UUNUTFI4WTk3MDBzUkpGM1po?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "UNICEF supports measles-rubella vaccination campaign to protect children in Nepal's flood-affected districts Unicef",
+      "category": "Epidemiology",
+      "title": "Interventions delivered in secondary or tertiary medical care settings to improve routine vaccination uptake in children and young people - BMJ Open",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WazNUb25pcWcxOXN4WjVCLWttUG4xM1NBQTR3VTZNMk53bjVZNEszTGE1Q2toNWdUUWwxVEViWmJhTUZNZDFiNE1fQ2M0YU5jbU9IZm1ZTHNCNC15cVg2SWpqT0RrSU8zR1dUNnpB?oc=5",
+      "publishedAt": 1798782039000,
+      "summary": "Interventions delivered in secondary or tertiary medical care settings to improve routine vaccination uptake in children and young people BMJ Open",
       "tags": [
-        "Measles",
-        "International Organization",
-        "News",
+        "Epidemiology",
+        "Unclassified",
         "English"
       ],
-      "score": 3,
+      "score": 2.5,
       "sources": [
         {
-          "name": "UNICEF",
-          "category": "UNICEF",
+          "name": "BMJ",
+          "category": "Epidemiology",
           "type": "rss"
         }
       ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOEJYb1FWMHhIekRKaGMyWjlUbC1GQjNRcVZwYUNZU0IzRk9zOXhNZldYRmhSYkM3RDVFZF9ueTJRU3BtTmkzeFVQU3puVkVJRjczMzVLZTJUQkphaFNKdlphT05jSFlsMjJuall5anZKS1Vsd1lZUkRldWprSnJWNnhvckpGY214dW9hRDJ4empmUTN1S1FIZTREYVVRZmlRWkU3VWIweGpsRExmRE9uTGN3UUNUTFI4WTk3MDBzUkpGM1po?oc=5",
-      "normalizedTitle": "UNICEF supports measles-rubella vaccination campaign to protect children in Nepal's flood-affected districts",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WazNUb25pcWcxOXN4WjVCLWttUG4xM1NBQTR3VTZNMk53bjVZNEszTGE1Q2toNWdUUWwxVEViWmJhTUZNZDFiNE1fQ2M0YU5jbU9IZm1ZTHNCNC15cVg2SWpqT0RrSU8zR1dUNnpB?oc=5",
+      "normalizedTitle": "Interventions delivered in secondary or tertiary medical care settings to improve routine vaccination uptake in children and young people",
       "meta": {
         "ids": {},
         "isCanadian": false,
         "isImportant": false,
         "isPHEIC": false
       },
-      "id": "url:vkmwqd"
+      "id": "url:gfeblg"
+    },
+    {
+      "sourceName": "BMJ",
+      "publisherName": "BMJ Open",
+      "sourceType": "rss",
+      "category": "Epidemiology",
+      "title": "‘They’ve all endorsed it…but I’m just not there:’ a qualitative exploration of COVID- 19 vaccine hesitancy reported by - BMJ Open",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qRTJ1amZXUFowbjJKWklPME5xUy12RGd5NjhpcE5vaGxlOXVXUXBEbVJIQ1FPUndwamN6WG54U1hzYzNZT3BOQVlvVzVPU0tYQ0ptT1pyZ1FYZ1psNk1JTEtPWTFNT01TWDBaSWpB?oc=5",
+      "publishedAt": 1798775466000,
+      "summary": "‘They’ve all endorsed it…but I’m just not there:’ a qualitative exploration of COVID- 19 vaccine hesitancy reported by BMJ Open",
+      "tags": [
+        "Epidemiology",
+        "Unclassified",
+        "English"
+      ],
+      "score": 2.5,
+      "sources": [
+        {
+          "name": "BMJ",
+          "category": "Epidemiology",
+          "type": "rss"
+        }
+      ],
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qRTJ1amZXUFowbjJKWklPME5xUy12RGd5NjhpcE5vaGxlOXVXUXBEbVJIQ1FPUndwamN6WG54U1hzYzNZT3BOQVlvVzVPU0tYQ0ptT1pyZ1FYZ1psNk1JTEtPWTFNT01TWDBaSWpB?oc=5",
+      "normalizedTitle": "‘They’ve all endorsed it…but I’m just not there:’ a qualitative exploration of COVID- 19 vaccine hesitancy reported by",
+      "meta": {
+        "ids": {},
+        "isCanadian": false,
+        "isImportant": false,
+        "isPHEIC": false
+      },
+      "id": "url:r0o1v2"
+    },
+    {
+      "sourceName": "BMJ",
+      "publisherName": "BMJ Open",
+      "sourceType": "rss",
+      "category": "Epidemiology",
+      "title": "Pharmacists’ approaches to vaccination consultations in Switzerland: a qualitative study comparing the roles of complementary - BMJ Open",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGekdhTmlMYi0zc1FPdDRrelg0Q21ZNnhoOE1vVEFWRlIySUJXVHNib1NBTHlDN05OSmgtaEw4d0ZOeC1HdHBXd2pyaUlyUVpadWpxMUhNNkk0cERCMDF1d0ZVZE5URUZSV01DYXpR?oc=5",
+      "publishedAt": 1798769497000,
+      "summary": "Pharmacists’ approaches to vaccination consultations in Switzerland: a qualitative study comparing the roles of complementary BMJ Open",
+      "tags": [
+        "Epidemiology",
+        "Unclassified",
+        "English"
+      ],
+      "score": 2.5,
+      "sources": [
+        {
+          "name": "BMJ",
+          "category": "Epidemiology",
+          "type": "rss"
+        }
+      ],
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGekdhTmlMYi0zc1FPdDRrelg0Q21ZNnhoOE1vVEFWRlIySUJXVHNib1NBTHlDN05OSmgtaEw4d0ZOeC1HdHBXd2pyaUlyUVpadWpxMUhNNkk0cERCMDF1d0ZVZE5URUZSV01DYXpR?oc=5",
+      "normalizedTitle": "Pharmacists’ approaches to vaccination consultations in Switzerland: a qualitative study comparing the roles of complementary",
+      "meta": {
+        "ids": {},
+        "isCanadian": false,
+        "isImportant": false,
+        "isPHEIC": false
+      },
+      "id": "url:sxxz60"
+    },
+    {
+      "sourceName": "OIAC",
+      "publisherName": "Public Health Ontario",
+      "sourceType": "rss",
+      "category": "OIAC",
+      "title": "PHO Rounds: From Misinformation to Motivation: Empowering Youth Vaccine Champions in Wellington-Dufferin-Guelph - Public Health Ontario",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVVROSEpQTFMtVWQtT1gwa0pvVHhib1IwUjk5UXYxRlpJZzIwNVhDM1JraXNnUThBVzBvaG1wTUZLX29QMTVPSTlRZkFxZHlCem5IRGJyMDRhcDR5dk9nTWMwYzVXWFB0a2M3YzZjb3UyY0hXa25jeFpwUHlWYTVRMnNhNWllR2JhbnFVY2kyRVZVd09IeDFLSFRnY0NBZWZVcUlLOGRzclBocDc2TTU1WHgtVkY2TUljU01XQ2pHQWR4anNPNnVGTl9rVmZZRTBvazhENmdBWmo0c3RXMGxWblRfNEd3dGZjTzFIdEtLejY3WlZIOHRwd3kxb1dVVFlrdDFEcXdIRWVXSkE?oc=5",
+      "publishedAt": 1798753126000,
+      "summary": "PHO Rounds: From Misinformation to Motivation: Empowering Youth Vaccine Champions in Wellington-Dufferin-Guelph Public Health Ontario",
+      "tags": [
+        "NITAG",
+        "Canada",
+        "Unclassified",
+        "English"
+      ],
+      "score": 2.5,
+      "sources": [
+        {
+          "name": "OIAC",
+          "category": "OIAC",
+          "type": "rss"
+        }
+      ],
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVVROSEpQTFMtVWQtT1gwa0pvVHhib1IwUjk5UXYxRlpJZzIwNVhDM1JraXNnUThBVzBvaG1wTUZLX29QMTVPSTlRZkFxZHlCem5IRGJyMDRhcDR5dk9nTWMwYzVXWFB0a2M3YzZjb3UyY0hXa25jeFpwUHlWYTVRMnNhNWllR2JhbnFVY2kyRVZVd09IeDFLSFRnY0NBZWZVcUlLOGRzclBocDc2TTU1WHgtVkY2TUljU01XQ2pHQWR4anNPNnVGTl9rVmZZRTBvazhENmdBWmo0c3RXMGxWblRfNEd3dGZjTzFIdEtLejY3WlZIOHRwd3kxb1dVVFlrdDFEcXdIRWVXSkE?oc=5",
+      "normalizedTitle": "PHO Rounds: From Misinformation to Motivation: Empowering Youth Vaccine Champions in Wellington-Dufferin-Guelph",
+      "meta": {
+        "ids": {},
+        "isCanadian": true,
+        "isImportant": false,
+        "isPHEIC": false
+      },
+      "id": "url:oe9icf"
     },
     {
       "sourceName": "BMJ",
@@ -2270,40 +2028,6 @@
       "id": "url:u2ecwj"
     },
     {
-      "sourceName": "STIKO",
-      "publisherName": "RKI edoc",
-      "sourceType": "rss",
-      "category": "NITAG",
-      "title": "STIKO-Empfehlung zur Keuchhusten-Impfung - RKI edoc",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uQmxJSERtLTdmdGNfSFNycWpzY0N2VWFKN2N6RVp3TVJHV0ltWndPMkVXbXBjWUhHczY4T21zbFJzX0ZndFptNThLOVV3OU5haHpjYUVlS21NLUhVaXpqVWRxTnRmMmxINmxwbEFHQQ?oc=5",
-      "publishedAt": 1798182273000,
-      "summary": "STIKO-Empfehlung zur Keuchhusten-Impfung RKI edoc",
-      "tags": [
-        "Translate",
-        "NITAG",
-        "Europe",
-        "Guideline",
-        "German"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "STIKO",
-          "category": "NITAG",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uQmxJSERtLTdmdGNfSFNycWpzY0N2VWFKN2N6RVp3TVJHV0ltWndPMkVXbXBjWUhHczY4T21zbFJzX0ZndFptNThLOVV3OU5haHpjYUVlS21NLUhVaXpqVWRxTnRmMmxINmxwbEFHQQ?oc=5",
-      "normalizedTitle": "STIKO-Empfehlung zur Keuchhusten-Impfung",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:x8xxft"
-    },
-    {
       "sourceName": "OIAC",
       "publisherName": "Public Health Ontario",
       "sourceType": "rss",
@@ -2368,38 +2092,6 @@
         "isPHEIC": false
       },
       "id": "url:12g0d8"
-    },
-    {
-      "sourceName": "Science",
-      "publisherName": "Science | AAAS",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "Editor’s Note for the Research Article “Vaccination with Leishmania hemoglobin receptor–encoding DNA protects against visceral leishmaniasis” - Science | AAAS",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJcGlkWnhaMHNvMEhPV0VnZ241dnBNQnFMdWZ4QVBYb2NwMi1LVVlwYUgyU2hiUnpQUTgwZ19tWTN2d2tEVHNQclJ6R0ZhSndSNEpqWlVyb2VEeHBIaEtDQWl0UHFiLWs?oc=5",
-      "publishedAt": 1798060496000,
-      "summary": "Editor’s Note for the Research Article “Vaccination with Leishmania hemoglobin receptor–encoding DNA protects against visceral leishmaniasis” Science | AAAS",
-      "tags": [
-        "Epidemiology",
-        "Unclassified",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "Science",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJcGlkWnhaMHNvMEhPV0VnZ241dnBNQnFMdWZ4QVBYb2NwMi1LVVlwYUgyU2hiUnpQUTgwZ19tWTN2d2tEVHNQclJ6R0ZhSndSNEpqWlVyb2VEeHBIaEtDQWl0UHFiLWs?oc=5",
-      "normalizedTitle": "Editor’s Note for the Research Article “Vaccination with Leishmania hemoglobin receptor–encoding DNA protects against visceral leishmaniasis”",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:44qk3y"
     },
     {
       "sourceName": "CIDRAP",
@@ -2571,70 +2263,6 @@
       "id": "url:8dgthg"
     },
     {
-      "sourceName": "Lancet",
-      "publisherName": "The Lancet",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "Ebola vaccine trials: ethical acceptability of trial design choices in Bundibugyo epidemics and future emergencies - The Lancet",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ053ODljSjlIY09seUxQT1FIWmVqY0pVUjV3eUZqdVM3RVlTbnZfRTJUbjVFXy1EVkZObGo3R3pPRHVHN2JrVjVqZDFFSUxMN1dNamhUbFlyeEdJTEFVd0JFTTBPTngteXFDeVNRZGp0VHd4WU5fNC1xeHdtT01rYmdXMzZxZThFTnRv?oc=5",
-      "publishedAt": 1798012800000,
-      "summary": "Ebola vaccine trials: ethical acceptability of trial design choices in Bundibugyo epidemics and future emergencies The Lancet",
-      "tags": [
-        "Epidemiology",
-        "Unclassified",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "Lancet",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ053ODljSjlIY09seUxQT1FIWmVqY0pVUjV3eUZqdVM3RVlTbnZfRTJUbjVFXy1EVkZObGo3R3pPRHVHN2JrVjVqZDFFSUxMN1dNamhUbFlyeEdJTEFVd0JFTTBPTngteXFDeVNRZGp0VHd4WU5fNC1xeHdtT01rYmdXMzZxZThFTnRv?oc=5",
-      "normalizedTitle": "Ebola vaccine trials: ethical acceptability of trial design choices in Bundibugyo epidemics and future emergencies",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:swud7p"
-    },
-    {
-      "sourceName": "Nature",
-      "publisherName": "Nature",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "Active immunization targeting an arthropod protein affects rickettsial pathogen transmission from infected ticks to the mammalian host - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iVng0SThRUEwwVkFRYmhNNDFESzJxUVlXWmQ5ZzJuMFduZ3VDU01iUWVOWlVNT20teHl6cWI2Q2tKQ1U2eTBxR0Jxc2xPbUlSLVZkTWNpRnB4UEQ5eXI4?oc=5",
-      "publishedAt": 1797989734000,
-      "summary": "Active immunization targeting an arthropod protein affects rickettsial pathogen transmission from infected ticks to the mammalian host Nature",
-      "tags": [
-        "Epidemiology",
-        "Unclassified",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "Nature",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iVng0SThRUEwwVkFRYmhNNDFESzJxUVlXWmQ5ZzJuMFduZ3VDU01iUWVOWlVNT20teHl6cWI2Q2tKQ1U2eTBxR0Jxc2xPbUlSLVZkTWNpRnB4UEQ5eXI4?oc=5",
-      "normalizedTitle": "Active immunization targeting an arthropod protein affects rickettsial pathogen transmission from infected ticks to the mammalian host",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:14ksk0"
-    },
-    {
       "sourceName": "Nature",
       "publisherName": "Nature",
       "sourceType": "rss",
@@ -2697,38 +2325,6 @@
         "isPHEIC": false
       },
       "id": "url:9kj9bs"
-    },
-    {
-      "sourceName": "CIDRAP",
-      "publisherName": "ivr.cidrap.umn.edu",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "Universal Influenza Vaccine Technology Landscape - ivr.cidrap.umn.edu",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmtNMktxTDAxWnVNMEg0N1doXzNDWVMtZEp3dFB6V3ZiRGdFOW9lZWNOMzJ6SFFkQWdiMjdJaUFDZXpzeU1yT0dSczZGcjR3MXRWSTRSOVNXSjhUa2hvOUN6VEZ0YXF3aDkxSTMtMnhMS3Fva3JGZGl5ak5rV2F5Tw?oc=5",
-      "publishedAt": 1797667200000,
-      "summary": "Universal Influenza Vaccine Technology Landscape ivr.cidrap.umn.edu",
-      "tags": [
-        "Epidemiology",
-        "Unclassified",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "CIDRAP",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmtNMktxTDAxWnVNMEg0N1doXzNDWVMtZEp3dFB6V3ZiRGdFOW9lZWNOMzJ6SFFkQWdiMjdJaUFDZXpzeU1yT0dSczZGcjR3MXRWSTRSOVNXSjhUa2hvOUN6VEZ0YXF3aDkxSTMtMnhMS3Fva3JGZGl5ak5rV2F5Tw?oc=5",
-      "normalizedTitle": "Universal Influenza Vaccine Technology Landscape",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:z16ebt"
     },
     {
       "sourceName": "Cell",
@@ -2890,528 +2486,6 @@
         "isPHEIC": false
       },
       "id": "url:c9vqrw"
-    },
-    {
-      "sourceName": "UKHSA",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "UKHSA",
-      "title": "Quarterly vaccination coverage statistics for children aged up to 5 years in the UK (COVER programme): July to September 2026 report - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNUUVkZUl2S1FVUk0talExZnYzVGN3ZEwyM0pxV3BZNlJCR3FjRWkwQzNLUV84RGhVdXI1MTRocEVGeWVxWHdMalN1d19zUlJvZy05V2pPVmVwa3Vja0ZSZlloX1N6cTVjOHFBTDBjcGo5eHBlWHVEZFpIeEVVQ0hvR2U5Y3NVc00yR0VyRmEwaXVqem5qbXR4RThhbnd1bzJUVHR0bjcxM3ZjX2JOYkl0NlRuMDc4aW5fRWNRaWoxdE15OTJ1ZU42Q2RpSnZ4aC1uaHlCdE9IWDlJeXNMRTd3dlZ5TjJZanc4elRuUjdEZFBUSGVFT3FCSnh1X1Z0LWozUDkzMUpmSmR4eHl5Q1pUeUFaR3ZJVGE4Wm9FQ3I1VFlqc1lXR3YyMTdNWW5TdTNyYmQ2Y29Zd01MY3VMNWxoTExKMGpTUnVCWVZ2eGJrczl2ZXNxUjNKQ1JNLWpvWVdsUXE5WWVmbDdaNWpDY1E?oc=5",
-      "publishedAt": 1797531985000,
-      "summary": "Quarterly vaccination coverage statistics for children aged up to 5 years in the UK (COVER programme): July to September 2026 report GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "Unclassified",
-        "PH Agency",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "UKHSA",
-          "category": "UKHSA",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNUUVkZUl2S1FVUk0talExZnYzVGN3ZEwyM0pxV3BZNlJCR3FjRWkwQzNLUV84RGhVdXI1MTRocEVGeWVxWHdMalN1d19zUlJvZy05V2pPVmVwa3Vja0ZSZlloX1N6cTVjOHFBTDBjcGo5eHBlWHVEZFpIeEVVQ0hvR2U5Y3NVc00yR0VyRmEwaXVqem5qbXR4RThhbnd1bzJUVHR0bjcxM3ZjX2JOYkl0NlRuMDc4aW5fRWNRaWoxdE15OTJ1ZU42Q2RpSnZ4aC1uaHlCdE9IWDlJeXNMRTd3dlZ5TjJZanc4elRuUjdEZFBUSGVFT3FCSnh1X1Z0LWozUDkzMUpmSmR4eHl5Q1pUeUFaR3ZJVGE4Wm9FQ3I1VFlqc1lXR3YyMTdNWW5TdTNyYmQ2Y29Zd01MY3VMNWxoTExKMGpTUnVCWVZ2eGJrczl2ZXNxUjNKQ1JNLWpvWVdsUXE5WWVmbDdaNWpDY1E?oc=5",
-      "normalizedTitle": "Quarterly vaccination coverage statistics for children aged up to 5 years in the UK (COVER programme): July to September 2026 report",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:4md0wp"
-    },
-    {
-      "sourceName": "BMJ",
-      "publisherName": "The BMJ",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "CONTRAINDICATIONS TO IMMUNISATION - The BMJ",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EekE0eGkyS0pMNFowa29nelhOMGs5M2Q0ZnhQamJsQXpGZ2lRdWd6Yjh3UVhURGdZRU1Qa3pZbkx1YnBwMFpkZmVLN2JSMGFQRE1SckI3eHdURVVNWURHd212SFA?oc=5",
-      "publishedAt": 1797523592000,
-      "summary": "CONTRAINDICATIONS TO IMMUNISATION The BMJ",
-      "tags": [
-        "Epidemiology",
-        "Unclassified",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "BMJ",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EekE0eGkyS0pMNFowa29nelhOMGs5M2Q0ZnhQamJsQXpGZ2lRdWd6Yjh3UVhURGdZRU1Qa3pZbkx1YnBwMFpkZmVLN2JSMGFQRE1SckI3eHdURVVNWURHd212SFA?oc=5",
-      "normalizedTitle": "CONTRAINDICATIONS TO IMMUNISATION",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:4a65d4"
-    },
-    {
-      "sourceName": "JCVI, UKHSA",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "JCVI",
-      "title": "Provisional childhood vaccination coverage: April 2026 - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPczR2czdiSzZGWDlIdWN4VjZ0bHRac1Rla0hWQWFudS1ZVDlfMGJyUzY1UE9NX1Vjd3gwUktLS3JVYmZWNGprRnFmUUdPcWhzOXg0T1lUbHM0QlFUd19PVzVpcnk0NmxuQ2F5QThXeTlvNUthVDdrS29JajB3cG04cjJmc21GMVFxWFBCcFF5X25VdEZUaUtWYjRvbUdRbGw0cm0tMkJqV29UWG1LVzlUOTdibGZCUks4UTIydnl1VXZha3kwWTBFSkgxcFRCNlFfb3h3T2pyX240NDNWNmlqV09ENnRFU1JQS24zVzlaNEJQYkE?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Provisional childhood vaccination coverage: April 2026 GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "English",
-        "Unclassified",
-        "PH Agency"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "JCVI",
-          "category": "JCVI",
-          "type": "rss"
-        },
-        {
-          "name": "UKHSA",
-          "category": "UKHSA",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPczR2czdiSzZGWDlIdWN4VjZ0bHRac1Rla0hWQWFudS1ZVDlfMGJyUzY1UE9NX1Vjd3gwUktLS3JVYmZWNGprRnFmUUdPcWhzOXg0T1lUbHM0QlFUd19PVzVpcnk0NmxuQ2F5QThXeTlvNUthVDdrS29JajB3cG04cjJmc21GMVFxWFBCcFF5X25VdEZUaUtWYjRvbUdRbGw0cm0tMkJqV29UWG1LVzlUOTdibGZCUks4UTIydnl1VXZha3kwWTBFSkgxcFRCNlFfb3h3T2pyX240NDNWNmlqV09ENnRFU1JQS24zVzlaNEJQYkE?oc=5",
-      "normalizedTitle": "Provisional childhood vaccination coverage: April 2026",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:izrder"
-    },
-    {
-      "sourceName": "JCVI, UKHSA",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "JCVI",
-      "title": "Provisional childhood vaccine coverage: October 2026 - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNekZRT0hpY3dWTGx1S3FfQjVLVWphN1hreld0bHVoeTFoWHRHWXF6RkJxckNuODBpa1BTZDZUSk81VzRxZGdFMDRKQWNIRk15aDF0MWllMVhzYTFJMjcxOHRNZmJXT3JnUVlQcXNQMmhyeTUyR2NnMUJvaDB2RC16anZyeEphRzdqeElrS0ZUZEJLbVlHUk5FdDYwVmpzY1NVbnFJLV8wM3lVcTlDbGQ3cjVYNjNXaGw5ckRITGRYQnZscWNtcDlOaEdGUFE4S2l4WktSVFplZ3lKMVFFOWNwMm5vcjExQWRWcVRLblFZSEE?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Provisional childhood vaccine coverage: October 2026 GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "English",
-        "Unclassified",
-        "PH Agency"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "JCVI",
-          "category": "JCVI",
-          "type": "rss"
-        },
-        {
-          "name": "UKHSA",
-          "category": "UKHSA",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNekZRT0hpY3dWTGx1S3FfQjVLVWphN1hreld0bHVoeTFoWHRHWXF6RkJxckNuODBpa1BTZDZUSk81VzRxZGdFMDRKQWNIRk15aDF0MWllMVhzYTFJMjcxOHRNZmJXT3JnUVlQcXNQMmhyeTUyR2NnMUJvaDB2RC16anZyeEphRzdqeElrS0ZUZEJLbVlHUk5FdDYwVmpzY1NVbnFJLV8wM3lVcTlDbGQ3cjVYNjNXaGw5ckRITGRYQnZscWNtcDlOaEdGUFE4S2l4WktSVFplZ3lKMVFFOWNwMm5vcjExQWRWcVRLblFZSEE?oc=5",
-      "normalizedTitle": "Provisional childhood vaccine coverage: October 2026",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:xmat37"
-    },
-    {
-      "sourceName": "JCVI, UKHSA",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "JCVI",
-      "title": "Provisional childhood vaccine coverage: August 2026 - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ0toRHdWRUVWbUlhZDNsaTFLM2NfS1poTHRtNGVaTmk1WTl4MTVvWTREMUJ5TF8tY2Fvc1luLUFuSTBLU0JmNG9MQjhsT1BBdVpJVGFKNDZSVVFTMXM2STEyN1pxRFBWelZnUklZVndOREtIT2MtOUthV3BGbGJTYnl0M0Q1Unh2RmNWM1MzWmtoUnBWeG1BZ2dOVVBHN29ua0JmLVQ0QjY2bnVQVmMzZ3BLdGRQN2JnZWRZV1hHekhiTWY1N3hvaklGTndrS2htLUVCc2tYZEtfNkU2MW5McFBRSXFyS1gxX2hPN0NVVQ?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Provisional childhood vaccine coverage: August 2026 GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "English",
-        "Unclassified",
-        "PH Agency"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "JCVI",
-          "category": "JCVI",
-          "type": "rss"
-        },
-        {
-          "name": "UKHSA",
-          "category": "UKHSA",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ0toRHdWRUVWbUlhZDNsaTFLM2NfS1poTHRtNGVaTmk1WTl4MTVvWTREMUJ5TF8tY2Fvc1luLUFuSTBLU0JmNG9MQjhsT1BBdVpJVGFKNDZSVVFTMXM2STEyN1pxRFBWelZnUklZVndOREtIT2MtOUthV3BGbGJTYnl0M0Q1Unh2RmNWM1MzWmtoUnBWeG1BZ2dOVVBHN29ua0JmLVQ0QjY2bnVQVmMzZ3BLdGRQN2JnZWRZV1hHekhiTWY1N3hvaklGTndrS2htLUVCc2tYZEtfNkU2MW5McFBRSXFyS1gxX2hPN0NVVQ?oc=5",
-      "normalizedTitle": "Provisional childhood vaccine coverage: August 2026",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:vd9jlw"
-    },
-    {
-      "sourceName": "JCVI",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "JCVI",
-      "title": "Provisional childhood vaccine coverage: July 2026 - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa2NsN3RPUmdpdmJKR0daMzhuanNicUhMVG05Z21uSVVtY1hoT25BR3pyNURKLXVYd2wwenJwdlhhbTQtcUJvakFQUHZGdFBRRHdKZXVPZDVfLVVTeXQtc3BSVG1jaHh6aTNqanpEd3Z0X21VUlRVbEk2UTlxbkFDbDVvWU9QN0NuOHplZmpFZWZDTlpZMHBpSmxDbDdNcDVKTFhQeDhFM3R1NVFmbEtOSUZLYllvU1VpaS1jYmdCanBuZlozQVVRNDVGMFhVUFJjTjhuMTd2bVcwb2pWd3dtNWd6ZjNlNGs1TU56SQ?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Provisional childhood vaccine coverage: July 2026 GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "JCVI",
-          "category": "JCVI",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa2NsN3RPUmdpdmJKR0daMzhuanNicUhMVG05Z21uSVVtY1hoT25BR3pyNURKLXVYd2wwenJwdlhhbTQtcUJvakFQUHZGdFBRRHdKZXVPZDVfLVVTeXQtc3BSVG1jaHh6aTNqanpEd3Z0X21VUlRVbEk2UTlxbkFDbDVvWU9QN0NuOHplZmpFZWZDTlpZMHBpSmxDbDdNcDVKTFhQeDhFM3R1NVFmbEtOSUZLYllvU1VpaS1jYmdCanBuZlozQVVRNDVGMFhVUFJjTjhuMTd2bVcwb2pWd3dtNWd6ZjNlNGs1TU56SQ?oc=5",
-      "normalizedTitle": "Provisional childhood vaccine coverage: July 2026",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:t6slv8"
-    },
-    {
-      "sourceName": "JCVI, UKHSA",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "JCVI",
-      "title": "Provisional childhood vaccine coverage: September 2026 - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR1prYWM1eV9lWHozazBzWUZ0ekhSMFZQRFZrYWVWdGROR0VUQ1ZrZTEybFV2MjhBX282Um9nZDFsVmxkOXNsYk1YWlc5blQwd3BzME9zcnY3Nml2M1J4bTFwaDJzZVBEanBiNWlMSHU4WENHME9pX3FkaTVhLURvT1BXa3RibDd6ajJXQWgzNWNSVFRwUERXLURCczFYZDctVExNcHJjelNvZ01fWmRmdXhZMkNEcjZSZVRDbDRiSU9qRWc0N1lMVjlRdWwxZTFUU3NSdW5TRWV2S2VzVDJLSnJNZTFlcUlLM3RaQkVyNk5LVkU?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Provisional childhood vaccine coverage: September 2026 GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "English",
-        "Unclassified",
-        "PH Agency"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "JCVI",
-          "category": "JCVI",
-          "type": "rss"
-        },
-        {
-          "name": "UKHSA",
-          "category": "UKHSA",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR1prYWM1eV9lWHozazBzWUZ0ekhSMFZQRFZrYWVWdGROR0VUQ1ZrZTEybFV2MjhBX282Um9nZDFsVmxkOXNsYk1YWlc5blQwd3BzME9zcnY3Nml2M1J4bTFwaDJzZVBEanBiNWlMSHU4WENHME9pX3FkaTVhLURvT1BXa3RibDd6ajJXQWgzNWNSVFRwUERXLURCczFYZDctVExNcHJjelNvZ01fWmRmdXhZMkNEcjZSZVRDbDRiSU9qRWc0N1lMVjlRdWwxZTFUU3NSdW5TRWV2S2VzVDJLSnJNZTFlcUlLM3RaQkVyNk5LVkU?oc=5",
-      "normalizedTitle": "Provisional childhood vaccine coverage: September 2026",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:hgxwfn"
-    },
-    {
-      "sourceName": "JCVI, UKHSA",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "JCVI",
-      "title": "Provisional childhood vaccine coverage: June 2026 - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOejJtQU91VnZaeU9lNWFUUVBwdEZmSWl4Njd3emlYMkRHYUZrVWxESy1sY0FCNU1aLXhocTlGRFM4cEVlLVktbmgyTW1wYUtFb3UybnFTdE5ueVFmNzhmVW9DZ01VSWdhOWxXZDRDeHJkQXFPQ1o1MUx1QTN1RUtFMmFlTnpJMC1oMjdKcHcxWFotdS1QSjRiREsyUGQ0dEVBVUpnNmxheTVuYy0zal9oNzhmb0lmNFJla0xGNGE0LXBOcldUOUdwNGhYQS1hTG9mWTFOY0ROUmlJNjRHdzNYUHItV0Rmckd3YUVLdQ?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Provisional childhood vaccine coverage: June 2026 GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "English",
-        "Unclassified",
-        "PH Agency"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "JCVI",
-          "category": "JCVI",
-          "type": "rss"
-        },
-        {
-          "name": "UKHSA",
-          "category": "UKHSA",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOejJtQU91VnZaeU9lNWFUUVBwdEZmSWl4Njd3emlYMkRHYUZrVWxESy1sY0FCNU1aLXhocTlGRFM4cEVlLVktbmgyTW1wYUtFb3UybnFTdE5ueVFmNzhmVW9DZ01VSWdhOWxXZDRDeHJkQXFPQ1o1MUx1QTN1RUtFMmFlTnpJMC1oMjdKcHcxWFotdS1QSjRiREsyUGQ0dEVBVUpnNmxheTVuYy0zal9oNzhmb0lmNFJla0xGNGE0LXBOcldUOUdwNGhYQS1hTG9mWTFOY0ROUmlJNjRHdzNYUHItV0Rmckd3YUVLdQ?oc=5",
-      "normalizedTitle": "Provisional childhood vaccine coverage: June 2026",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:jd5x9w"
-    },
-    {
-      "sourceName": "JCVI",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "JCVI",
-      "title": "Young people urged to get free MenB jab as deadline extended - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVREcHF5cXRKdGxjUWgtbjE1azRpVlcwWW1lZUhQRTlVcXZJQ2NZQWFFYUN3aWFmUF9RV2hGLXFTc2NTT2Z0Tk9NdTEtaFNQNGZIMXgySEtTNnFZRWE0UVItLUFOMnRLbk5Yc1hrbkRTSTZ1cUh3SFJaOFJBOHExbmJyWjRrYk4waFgyazVVM0thNEEwaU8xX0FPbw?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Young people urged to get free MenB jab as deadline extended GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "JCVI",
-          "category": "JCVI",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVREcHF5cXRKdGxjUWgtbjE1azRpVlcwWW1lZUhQRTlVcXZJQ2NZQWFFYUN3aWFmUF9RV2hGLXFTc2NTT2Z0Tk9NdTEtaFNQNGZIMXgySEtTNnFZRWE0UVItLUFOMnRLbk5Yc1hrbkRTSTZ1cUh3SFJaOFJBOHExbmJyWjRrYk4waFgyazVVM0thNEEwaU8xX0FPbw?oc=5",
-      "normalizedTitle": "Young people urged to get free MenB jab as deadline extended",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:hwpjuv"
-    },
-    {
-      "sourceName": "JCVI",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "JCVI",
-      "title": "Pneumococcal vaccine coverage and uptake in older adults and clinical risk groups (England): April 2025 to March 2026 - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQR2FJSmhGbkliLXI1cXE0SUY5U05YVWUzaVBqQndkVzhCdVdjZGM4TzczcU15RlkwUnZUY1F2REY2OFBMUlVMckxTbUNEcF9wbEt2VW5WUF81RG84SmE2VU1FZDlRR1B5Q2tvckxkd25BSUFlLTBHcnA0aDlkbFYyVmZKUWNkcjgyQVhGMjJTeGhYbTlBM0w2Qm51STJ2UFd6ZU1Hazg1SGZrXzNlVDNQaGNkb1pQMWk4ckhSbEx3UDBNRXFDYnhWT3lHWXdmWi11dHBRRFRDemVEUHU0QUdXY1NiX1NSd1BwZlhiZXh5aW1aX3N3Z29YUFJCWXN1QWNOYXhuV0pVSlFDR0IwVEoyRHU4ZGhYNnVLNGt4TkJlYVdlYWc?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Pneumococcal vaccine coverage and uptake in older adults and clinical risk groups (England): April 2025 to March 2026 GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "JCVI",
-          "category": "JCVI",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQR2FJSmhGbkliLXI1cXE0SUY5U05YVWUzaVBqQndkVzhCdVdjZGM4TzczcU15RlkwUnZUY1F2REY2OFBMUlVMckxTbUNEcF9wbEt2VW5WUF81RG84SmE2VU1FZDlRR1B5Q2tvckxkd25BSUFlLTBHcnA0aDlkbFYyVmZKUWNkcjgyQVhGMjJTeGhYbTlBM0w2Qm51STJ2UFd6ZU1Hazg1SGZrXzNlVDNQaGNkb1pQMWk4ckhSbEx3UDBNRXFDYnhWT3lHWXdmWi11dHBRRFRDemVEUHU0QUdXY1NiX1NSd1BwZlhiZXh5aW1aX3N3Z29YUFJCWXN1QWNOYXhuV0pVSlFDR0IwVEoyRHU4ZGhYNnVLNGt4TkJlYVdlYWc?oc=5",
-      "normalizedTitle": "Pneumococcal vaccine coverage and uptake in older adults and clinical risk groups (England): April 2025 to March 2026",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:9tst4o"
-    },
-    {
-      "sourceName": "UKHSA",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "UKHSA",
-      "title": "Supporting immunisation programmes for children and young people - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWM4QnFxeUlpRnVqV2R3OFZ5eE1XbFpsaFNVZWYtbmd1MWFSMngtYTdrMGlITVpxUFpYR1pSaEtHRU1MTTVkSGdrS0VjNkZnNktiNERSUWlnRmNXNzhYdTBQeFhJcVMtLWFWWlFoNm5XQ21mTlJDNnVGVUNWWVdIekpvOEd0M0lGU1dUcVZwdHI2aXhCV1lZODIydjIwTWp1N1NLd2tORHZHdHJZaXgybWtFNkZCRHdJZlRHWnd3cmdrNzlJcjBPTmhUVE5kcTYyMkh3?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Supporting immunisation programmes for children and young people GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "Unclassified",
-        "PH Agency",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "UKHSA",
-          "category": "UKHSA",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWM4QnFxeUlpRnVqV2R3OFZ5eE1XbFpsaFNVZWYtbmd1MWFSMngtYTdrMGlITVpxUFpYR1pSaEtHRU1MTTVkSGdrS0VjNkZnNktiNERSUWlnRmNXNzhYdTBQeFhJcVMtLWFWWlFoNm5XQ21mTlJDNnVGVUNWWVdIekpvOEd0M0lGU1dUcVZwdHI2aXhCV1lZODIydjIwTWp1N1NLd2tORHZHdHJZaXgybWtFNkZCRHdJZlRHWnd3cmdrNzlJcjBPTmhUVE5kcTYyMkh3?oc=5",
-      "normalizedTitle": "Supporting immunisation programmes for children and young people",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:10kwvn"
-    },
-    {
-      "sourceName": "UKHSA",
-      "publisherName": "GOV.UK",
-      "sourceType": "rss",
-      "category": "UKHSA",
-      "title": "Provisional childhood vaccine coverage: May 2026 - GOV.UK",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM1l2NWF2X1BUQldOX1R0dFhUcVZGQnBFN2lMTHVhN0pMeFNBbU9qckdSOUY1NTNnaTlBc1NlRjJ6WTJtVGgxVmxHeWdJclREd3NwZXA0S0pkbmhTaEFYTGNCd2hkYzlpaHR0S1U0OEZNQjdDLUhpck9zRzBHNVJCV0NpS3BzU2U3ZFpHcEEwY2ZldVVRYWRqTktjdFJJcUswcGJKSWEwbG9jM3lub01XdGc2SEljMVhwODRFWjVKSnh4dXFiclQ5MTFNajIyOGZKOFB2OEhjTTVTUVFwLWFIVGMzN20wUVhyVDBJ?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Provisional childhood vaccine coverage: May 2026 GOV.UK",
-      "tags": [
-        "NITAG",
-        "Europe",
-        "Unclassified",
-        "PH Agency",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "UKHSA",
-          "category": "UKHSA",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM1l2NWF2X1BUQldOX1R0dFhUcVZGQnBFN2lMTHVhN0pMeFNBbU9qckdSOUY1NTNnaTlBc1NlRjJ6WTJtVGgxVmxHeWdJclREd3NwZXA0S0pkbmhTaEFYTGNCd2hkYzlpaHR0S1U0OEZNQjdDLUhpck9zRzBHNVJCV0NpS3BzU2U3ZFpHcEEwY2ZldVVRYWRqTktjdFJJcUswcGJKSWEwbG9jM3lub01XdGc2SEljMVhwODRFWjVKSnh4dXFiclQ5MTFNajIyOGZKOFB2OEhjTTVTUVFwLWFIVGMzN20wUVhyVDBJ?oc=5",
-      "normalizedTitle": "Provisional childhood vaccine coverage: May 2026",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:96x9rp"
-    },
-    {
-      "sourceName": "CIDRAP",
-      "publisherName": "CIDRAP",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTVMTHM2WEdiMm5vbDNEQmxXTl9HMllxaDZOS2tOaVRHaXBmSWZPNUJCaUQtelVqMXZ4TlctaXRTaXNnWlBCVnk4TEtfR0xjeEdScHQyVHU1Nktrbmt3Ym50YXVHbmExUGlBY3ZRN0h5cWFLMjN2Y3VBOC1fYTNPTlFMTEc2VTVQMUpXalpaOEJneXNtaGl2OXdyZ2pPNllGbkdLWU5weUkxSjZRWW1uVGlTb2JDRnpqVmF6R1BsTUlyNTA?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations CIDRAP",
-      "tags": [
-        "Epidemiology",
-        "Unclassified",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "CIDRAP",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTVMTHM2WEdiMm5vbDNEQmxXTl9HMllxaDZOS2tOaVRHaXBmSWZPNUJCaUQtelVqMXZ4TlctaXRTaXNnWlBCVnk4TEtfR0xjeEdScHQyVHU1Nktrbmt3Ym50YXVHbmExUGlBY3ZRN0h5cWFLMjN2Y3VBOC1fYTNPTlFMTEc2VTVQMUpXalpaOEJneXNtaGl2OXdyZ2pPNllGbkdLWU5weUkxSjZRWW1uVGlTb2JDRnpqVmF6R1BsTUlyNTA?oc=5",
-      "normalizedTitle": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:9e5blh"
-    },
-    {
-      "sourceName": "CIDRAP",
-      "publisherName": "CIDRAP",
-      "sourceType": "rss",
-      "category": "Epidemiology",
-      "title": "COVID vaccine mandates affected 10% of Americans’ careers, survey shows - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnZjUTVBNjRkc0pWVU5fTWt5Z2dXNWNfMFJBTDB0ZVhmSUlBeDZkR2VBaUtjZnhVUDJPS0tVTDNzcWhJcHVtV01YMjFFdzltRHNucmpsVFB5ZGR1YmNGM2J1S3FMdWRhTkRQSnlFME9SS3hLbGhGVC1LcEpSSk1MLWViOVBEalNVTnZrRVZpZnVZYmJOY2c4SVF5ajJJY1RNQlh3?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "COVID vaccine mandates affected 10% of Americans’ careers, survey shows CIDRAP",
-      "tags": [
-        "Epidemiology",
-        "Unclassified",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "CIDRAP",
-          "category": "Epidemiology",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnZjUTVBNjRkc0pWVU5fTWt5Z2dXNWNfMFJBTDB0ZVhmSUlBeDZkR2VBaUtjZnhVUDJPS0tVTDNzcWhJcHVtV01YMjFFdzltRHNucmpsVFB5ZGR1YmNGM2J1S3FMdWRhTkRQSnlFME9SS3hLbGhGVC1LcEpSSk1MLWViOVBEalNVTnZrRVZpZnVZYmJOY2c4SVF5ajJJY1RNQlh3?oc=5",
-      "normalizedTitle": "COVID vaccine mandates affected 10% of Americans’ careers, survey shows",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:7bfsrw"
-    },
-    {
-      "sourceName": "ATAGI",
-      "publisherName": "Australian Government Department of Health, Disability and Ageing",
-      "sourceType": "rss",
-      "category": "ATAGI",
-      "title": "Immunisation for work - Australian Government Department of Health, Disability and Ageing",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdXZ5cmdCcUk4d1J5S2VfVGV3eUJxbllrcEVFTVVYdTVOa0lpUGR2T3V2UVB2RkdzSE9KNElYTXA0TC02SjBnN2tJcTUyaWE5RjdWbDA5TVl3cTlCVHVxYTFLQ1NiZkJfTWppQlpWWHNVNHFYNE1Wb1o5d21mMmRxcXRUVUw3eVdHTGJSLVZQZw?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Immunisation for work Australian Government Department of Health, Disability and Ageing",
-      "tags": [
-        "NITAG",
-        "Unclassified",
-        "Asia-Pac",
-        "English"
-      ],
-      "score": 2.5,
-      "sources": [
-        {
-          "name": "ATAGI",
-          "category": "ATAGI",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdXZ5cmdCcUk4d1J5S2VfVGV3eUJxbllrcEVFTVVYdTVOa0lpUGR2T3V2UVB2RkdzSE9KNElYTXA0TC02SjBnN2tJcTUyaWE5RjdWbDA5TVl3cTlCVHVxYTFLQ1NiZkJfTWppQlpWWHNVNHFYNE1Wb1o5d21mMmRxcXRUVUw3eVdHTGJSLVZQZw?oc=5",
-      "normalizedTitle": "Immunisation for work",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:dqr0c6"
     },
     {
       "sourceName": "PubMed",
@@ -3721,6 +2795,40 @@
         "isPHEIC": false
       },
       "id": "pmid:43236272"
+    },
+    {
+      "sourceName": "PubMed",
+      "publisherName": "Mol Immunol",
+      "sourceType": "api",
+      "category": "publication",
+      "title": "Dual-genotype multi-epitope vaccine targeting high-risk HPV types 16 and 18 against prostate cancer: A reverse vaccinomics-supported mRNA vaccine construction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262843/",
+      "publishedAt": 1798675200000,
+      "summary": "Authors: Paul I. Source: Mol Immunol.",
+      "tags": [
+        "HPV",
+        "Study",
+        "PubMed"
+      ],
+      "score": 2,
+      "sources": [
+        {
+          "name": "PubMed",
+          "category": "publication",
+          "type": "api"
+        }
+      ],
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43262843",
+      "normalizedTitle": "Dual-genotype multi-epitope vaccine targeting high-risk HPV types 16 and 18 against prostate cancer: A reverse vaccinomics-supported mRNA vaccine construction.",
+      "meta": {
+        "ids": {
+          "pmid": "43262843"
+        },
+        "isCanadian": false,
+        "isImportant": false,
+        "isPHEIC": false
+      },
+      "id": "pmid:43262843"
     },
     {
       "sourceName": "PubMed",
@@ -4307,19 +3415,20 @@
     },
     {
       "sourceName": "PubMed",
-      "publisherName": "Ann Agric Environ Med",
+      "publisherName": "J Clin Virol",
       "sourceType": "api",
       "category": "publication",
-      "title": "Granularity matters - measles first- and second-dose vaccination coverage in Poland, 2014-2018.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43256855/",
-      "publishedAt": 1797465600000,
-      "summary": "Authors: Nowicka PM. Source: Ann Agric Environ Med.",
+      "title": "Community-acquired pneumonia following hospitalisation for vaccine preventable respiratory infections: A statewide retrospective cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263052/",
+      "publishedAt": 1797984000000,
+      "summary": "Authors: Brereton RE. Source: J Clin Virol.",
       "tags": [
-        "Measles",
+        "Epidemiology",
+        "Unclassified",
         "Study",
         "PubMed"
       ],
-      "score": 2,
+      "score": 1.5,
       "sources": [
         {
           "name": "PubMed",
@@ -4327,86 +3436,86 @@
           "type": "api"
         }
       ],
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43256855",
-      "normalizedTitle": "Granularity matters - measles first- and second-dose vaccination coverage in Poland, 2014-2018.",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43263052",
+      "normalizedTitle": "Community-acquired pneumonia following hospitalisation for vaccine preventable respiratory infections: A statewide retrospective cohort study.",
       "meta": {
         "ids": {
-          "pmid": "43256855"
+          "pmid": "43263052"
         },
         "isCanadian": false,
         "isImportant": false,
         "isPHEIC": false
       },
-      "id": "pmid:43256855"
+      "id": "pmid:43263052"
     },
     {
-      "sourceName": "PubMed",
-      "publisherName": "J Pediatr Adolesc Gynecol",
-      "sourceType": "api",
-      "category": "publication",
-      "title": "HPV Vaccine Initiation Among Adolescents and Young Adults with and without Documented Disabilities: A Single-Center Retrospective Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205762/",
-      "publishedAt": 1797465600000,
-      "summary": "Authors: Rager TL. Source: J Pediatr Adolesc Gynecol.",
+      "sourceName": "MedicalXpress, EurekAlert",
+      "publisherName": "Medical Xpress",
+      "sourceType": "rss",
+      "category": "MedicalXpress",
+      "title": "Timing is everything in new cancer vaccine design - Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hVDk0bmEzTGIwdndKS2ZwdzduUk1tcy1WeDRyc09rOUN6cHZLdktuZlZRMERMSkdIS1Z1b0VWcG5ack5GZktVUEtJcEtxV3VGc0psaHFRSHNmX1hB?oc=5",
+      "publishedAt": 1798830686000,
+      "summary": "Timing is everything in new cancer vaccine design Medical Xpress",
       "tags": [
-        "HPV",
-        "Study",
-        "PubMed"
+        "Unclassified",
+        "News",
+        "English"
       ],
-      "score": 2,
+      "score": 1.1,
       "sources": [
         {
-          "name": "PubMed",
-          "category": "publication",
-          "type": "api"
+          "name": "MedicalXpress",
+          "category": "MedicalXpress",
+          "type": "rss"
+        },
+        {
+          "name": "EurekAlert",
+          "category": " EurekAlert",
+          "type": "rss"
         }
       ],
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205762",
-      "normalizedTitle": "HPV Vaccine Initiation Among Adolescents and Young Adults with and without Documented Disabilities: A Single-Center Retrospective Study.",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hVDk0bmEzTGIwdndKS2ZwdzduUk1tcy1WeDRyc09rOUN6cHZLdktuZlZRMERMSkdIS1Z1b0VWcG5ack5GZktVUEtJcEtxV3VGc0psaHFRSHNmX1hB?oc=5",
+      "normalizedTitle": "Timing is everything in new cancer vaccine design",
       "meta": {
-        "ids": {
-          "pmid": "43205762"
-        },
+        "ids": {},
         "isCanadian": false,
         "isImportant": false,
         "isPHEIC": false
       },
-      "id": "pmid:43205762"
+      "id": "url:tghb7z"
     },
     {
-      "sourceName": "PubMed",
-      "publisherName": "Prev Med",
-      "sourceType": "api",
-      "category": "publication",
-      "title": "Digital health communication patterns and human papillomavirus vaccination in the United States: an analysis of social media discourse.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205653/",
-      "publishedAt": 1797465600000,
-      "summary": "Authors: Guo Y. Source: Prev Med.",
+      "sourceName": "GSK",
+      "publisherName": "GSK",
+      "sourceType": "rss",
+      "category": "GSK",
+      "title": "Vaccine Sales 桃園 小兒疫苗 in Taipei, Taipeh, Taiwan | Sales at GSK - GSK",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3U1NUFjVGUtQ2MtMDY3WGtPREc5ekM3T1NRLTRBaUNINWJDc2J5UmJHRXdFajItM3hzdWk5ZGRPV1ZVWTRMZEE0bmtLZ1pfR2duZzVPdExmMlVKYndTeTB5eTJNWWhOYWRMa2tsVTNhLTlXdTF5N1IwT3BKZnZFVUVqTVVHbkoxN0s1cHpHUWJaS3ZteTFfcGNxX1pTcTNMR2VjQTM3UmpzWjA?oc=5",
+      "publishedAt": 1798754542000,
+      "summary": "Vaccine Sales 桃園 小兒疫苗 in Taipei, Taipeh, Taiwan | Sales at GSK GSK",
       "tags": [
-        "HPV",
-        "US",
-        "Study",
-        "PubMed"
+        "Unclassified",
+        "News",
+        "English"
       ],
-      "score": 2,
+      "score": 1.1,
       "sources": [
         {
-          "name": "PubMed",
-          "category": "publication",
-          "type": "api"
+          "name": "GSK",
+          "category": "GSK",
+          "type": "rss"
         }
       ],
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205653",
-      "normalizedTitle": "Digital health communication patterns and human papillomavirus vaccination in the United States: an analysis of social media discourse.",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3U1NUFjVGUtQ2MtMDY3WGtPREc5ekM3T1NRLTRBaUNINWJDc2J5UmJHRXdFajItM3hzdWk5ZGRPV1ZVWTRMZEE0bmtLZ1pfR2duZzVPdExmMlVKYndTeTB5eTJNWWhOYWRMa2tsVTNhLTlXdTF5N1IwT3BKZnZFVUVqTVVHbkoxN0s1cHpHUWJaS3ZteTFfcGNxX1pTcTNMR2VjQTM3UmpzWjA?oc=5",
+      "normalizedTitle": "Vaccine Sales 桃園 小兒疫苗 in Taipei, Taipeh, Taiwan | Sales at GSK",
       "meta": {
-        "ids": {
-          "pmid": "43205653"
-        },
+        "ids": {},
         "isCanadian": false,
         "isImportant": false,
         "isPHEIC": false
       },
-      "id": "pmid:43205653"
+      "id": "url:84v3bo"
     },
     {
       "sourceName": "GSK",
@@ -4828,36 +3937,36 @@
       "id": "url:9e6x2l"
     },
     {
-      "sourceName": "EurekAlert",
-      "publisherName": "EurekAlert!",
+      "sourceName": "Reuters",
+      "publisherName": "Reuters",
       "sourceType": "rss",
-      "category": "EurekAlert",
-      "title": "New vaccine shows promise in protecting against stomach cancer - EurekAlert!",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5maGlqYTlSMU9IXzFfRGRLa1BHQmhreWs5Q3I0RFZkd09oU3hGSXlGSnZuSXY4eHRnVUkwdklZdDZnVC1wRTVwYWJFbDlXU2dvQWNfRllvdDFFeHJ2?oc=5",
-      "publishedAt": 1798079987000,
-      "summary": "New vaccine shows promise in protecting against stomach cancer EurekAlert!",
+      "category": "News",
+      "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzIzQk1UNWc1MzRpNGZST2k3YVczR1dWRWhEVE1QVTFPZzR3WXhWVnV3ZmRuTTFJODBVZEhnNTMyM0FTNHl2aWdDTHRDek1ySDFyeUlrWHRpMUlpbkRvUmRCa1ZvLVJPWEw2eFFuNUtwYWJBWEVEYks1SUxJZlM4dDZva2ZQeTg3cHZfaU4xdzhXNG9TOUNQX09OVnVUc1ZHSWVMNjBvd0U2aGtScFNuSWk2amlMM3M2TmlDUTlMVE05SkJzU2FGX3lR?oc=5",
+      "publishedAt": 1798088472000,
+      "summary": "Venezuelan man shot by US immigration agent in Texas is released from federal custody Reuters",
       "tags": [
         "Unclassified",
-        "News",
+        "Epidemiology",
         "English"
       ],
       "score": 1.1,
       "sources": [
         {
-          "name": "EurekAlert",
-          "category": " EurekAlert",
+          "name": "Reuters",
+          "category": "News",
           "type": "rss"
         }
       ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5maGlqYTlSMU9IXzFfRGRLa1BHQmhreWs5Q3I0RFZkd09oU3hGSXlGSnZuSXY4eHRnVUkwdklZdDZnVC1wRTVwYWJFbDlXU2dvQWNfRllvdDFFeHJ2?oc=5",
-      "normalizedTitle": "New vaccine shows promise in protecting against stomach cancer",
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzIzQk1UNWc1MzRpNGZST2k3YVczR1dWRWhEVE1QVTFPZzR3WXhWVnV3ZmRuTTFJODBVZEhnNTMyM0FTNHl2aWdDTHRDek1ySDFyeUlrWHRpMUlpbkRvUmRCa1ZvLVJPWEw2eFFuNUtwYWJBWEVEYks1SUxJZlM4dDZva2ZQeTg3cHZfaU4xdzhXNG9TOUNQX09OVnVUc1ZHSWVMNjBvd0U2aGtScFNuSWk2amlMM3M2TmlDUTlMVE05SkJzU2FGX3lR?oc=5",
+      "normalizedTitle": "Venezuelan man shot by US immigration agent in Texas is released from federal custody",
       "meta": {
         "ids": {},
         "isCanadian": false,
         "isImportant": false,
         "isPHEIC": false
       },
-      "id": "url:mzhxpr"
+      "id": "url:nz6icx"
     },
     {
       "sourceName": "MedicalXpress",
@@ -4924,38 +4033,6 @@
       "id": "url:keazfm"
     },
     {
-      "sourceName": "AstraZeneca",
-      "publisherName": "AstraZeneca",
-      "sourceType": "rss",
-      "category": "AstraZeneca",
-      "title": "Senior Manager, Patient Services Vaccination Operations - AstraZeneca",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDhHSTd6Z3BWZzQtODFweUE2SG1HWUVOYkc2bmxaMG9JTkxxWWlqbFZueW9SeU95YmRTa00zTVpxOS1Jdm56blViSmpmQXNZdGxtNXdQM2NDczE4Q3BaWmlCNzdtLUk2Q2tINXdLNFNuT3EyTUZXazVQUV9nUlMydmdrVmNjZ2xuOS0ydEJBOFVUNUJHLXZNcHFDTmxnVHQwaHJac2MtZzNRQWEya0Q2cWJUMHlMdVdXQkVjdA?oc=5",
-      "publishedAt": 1798049243000,
-      "summary": "Senior Manager, Patient Services Vaccination Operations AstraZeneca",
-      "tags": [
-        "Unclassified",
-        "News",
-        "English"
-      ],
-      "score": 1.1,
-      "sources": [
-        {
-          "name": "AstraZeneca",
-          "category": "AstraZeneca",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRDhHSTd6Z3BWZzQtODFweUE2SG1HWUVOYkc2bmxaMG9JTkxxWWlqbFZueW9SeU95YmRTa00zTVpxOS1Jdm56blViSmpmQXNZdGxtNXdQM2NDczE4Q3BaWmlCNzdtLUk2Q2tINXdLNFNuT3EyTUZXazVQUV9nUlMydmdrVmNjZ2xuOS0ydEJBOFVUNUJHLXZNcHFDTmxnVHQwaHJac2MtZzNRQWEya0Q2cWJUMHlMdVdXQkVjdA?oc=5",
-      "normalizedTitle": "Senior Manager, Patient Services Vaccination Operations",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:jabzxf"
-    },
-    {
       "sourceName": "Gavi",
       "publisherName": "Gavi, the Vaccine Alliance",
       "sourceType": "rss",
@@ -5020,6 +4097,38 @@
         "isPHEIC": false
       },
       "id": "url:nefby0"
+    },
+    {
+      "sourceName": "GSK",
+      "publisherName": "GSK",
+      "sourceType": "rss",
+      "category": "GSK",
+      "title": "Vaccine Sales - 新北市 CVRM in Taipei, Taipei City, Taiwan | Sales at GSK - GSK",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFlTd2JmLXpCQjBWUFBiX3BoWjgwUWtEWTlYMEM0Q1BydnVCbl94aHlGTGpVbXNBRHFYY0h2bVYyYU1pQTRIcmp5c3puVlBIYnBia1VnNVgxTzZqVkkzTzVXcF94a1RRamRERDZOTVBMTS1lcnlvQjN2RWFEWFVKUEt0VVJ2YkFNclQwUw?oc=5",
+      "publishedAt": 1797978427000,
+      "summary": "Vaccine Sales - 新北市 CVRM in Taipei, Taipei City, Taiwan | Sales at GSK GSK",
+      "tags": [
+        "Unclassified",
+        "News",
+        "English"
+      ],
+      "score": 1.1,
+      "sources": [
+        {
+          "name": "GSK",
+          "category": "GSK",
+          "type": "rss"
+        }
+      ],
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFlTd2JmLXpCQjBWUFBiX3BoWjgwUWtEWTlYMEM0Q1BydnVCbl94aHlGTGpVbXNBRHFYY0h2bVYyYU1pQTRIcmp5c3puVlBIYnBia1VnNVgxTzZqVkkzTzVXcF94a1RRamRERDZOTVBMTS1lcnlvQjN2RWFEWFVKUEt0VVJ2YkFNclQwUw?oc=5",
+      "normalizedTitle": "Vaccine Sales - 新北市 CVRM in Taipei, Taipei City, Taiwan | Sales at GSK",
+      "meta": {
+        "ids": {},
+        "isCanadian": false,
+        "isImportant": false,
+        "isPHEIC": false
+      },
+      "id": "url:azgwd9"
     },
     {
       "sourceName": "UNICEF",
@@ -5647,6 +4756,38 @@
       "id": "url:n16dvo"
     },
     {
+      "sourceName": "Your Local Epidemiologist",
+      "publisherName": "Your Local Epidemiologist",
+      "sourceType": "rss",
+      "category": "Your Local Epidemiologist",
+      "title": "Do I need a MMR vaccine? - Your Local Epidemiologist",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42MzVJVGRsdExGZl92MUNfQkpNQWRIVHpQckhfWnlWbG41NXNuR1lfbEpkSnhnNGdpMnQyaXF3Ujd1NzhkVTlKQWZiTzdGSjhJRXFVOWZTaU45RUpJVDdoTmNFazhzRWFmN19Kb2NVZF9UaDhWTG1RTHZ3?oc=5",
+      "publishedAt": 1797580800000,
+      "summary": "Do I need a MMR vaccine? Your Local Epidemiologist",
+      "tags": [
+        "Unclassified",
+        "News",
+        "English"
+      ],
+      "score": 1.1,
+      "sources": [
+        {
+          "name": "Your Local Epidemiologist",
+          "category": "Your Local Epidemiologist",
+          "type": "rss"
+        }
+      ],
+      "canonicalUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42MzVJVGRsdExGZl92MUNfQkpNQWRIVHpQckhfWnlWbG41NXNuR1lfbEpkSnhnNGdpMnQyaXF3Ujd1NzhkVTlKQWZiTzdGSjhJRXFVOWZTaU45RUpJVDdoTmNFazhzRWFmN19Kb2NVZF9UaDhWTG1RTHZ3?oc=5",
+      "normalizedTitle": "Do I need a MMR vaccine?",
+      "meta": {
+        "ids": {},
+        "isCanadian": false,
+        "isImportant": false,
+        "isPHEIC": false
+      },
+      "id": "url:vuh24t"
+    },
+    {
       "sourceName": "WHO",
       "publisherName": "WHO IRIS Repository",
       "sourceType": "rss",
@@ -5679,199 +4820,72 @@
       "id": "url:fav5wd"
     },
     {
-      "sourceName": "Reuters",
-      "publisherName": "Reuters",
-      "sourceType": "rss",
-      "category": "News",
-      "title": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdk1SaUtwX3d4dlQtR3Y5TjNKSFlvRnJDX0M2Y0MzRG90b2k4QjM5dWNQWEtVd2lLOGZsM19hWkh3T25PalJBVk5CdTZSbnhfbFNKaHczNFRqbW1RZWJqemk3ZFhBVjNkN3JCVG9FVE1PTGNTdlp0aVVSazcxSmttbTFsdnJmSEJCbUZXVzBBdlZJbVJxZS1TWVB5a0kzWXgwU1RJMXBEQmswTDZiUDNwODhIc01sc0hnblBNQWJJWTN0S2VpR3phQg?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise Reuters",
+      "sourceName": "PubMed",
+      "publisherName": "Vaccine",
+      "sourceType": "api",
+      "category": "publication",
+      "title": "Parent and Teens - Who makes the decisions about healthcare and vaccinations?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263001/",
+      "publishedAt": 1798675200000,
+      "summary": "Authors: Middleman AB. Source: Vaccine.",
       "tags": [
         "Unclassified",
-        "Epidemiology",
-        "English"
+        "Study",
+        "PubMed"
       ],
-      "score": 1.1,
+      "score": 0.1,
       "sources": [
         {
-          "name": "Reuters",
-          "category": "News",
-          "type": "rss"
+          "name": "PubMed",
+          "category": "publication",
+          "type": "api"
         }
       ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdk1SaUtwX3d4dlQtR3Y5TjNKSFlvRnJDX0M2Y0MzRG90b2k4QjM5dWNQWEtVd2lLOGZsM19hWkh3T25PalJBVk5CdTZSbnhfbFNKaHczNFRqbW1RZWJqemk3ZFhBVjNkN3JCVG9FVE1PTGNTdlp0aVVSazcxSmttbTFsdnJmSEJCbUZXVzBBdlZJbVJxZS1TWVB5a0kzWXgwU1RJMXBEQmswTDZiUDNwODhIc01sc0hnblBNQWJJWTN0S2VpR3phQg?oc=5",
-      "normalizedTitle": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43263001",
+      "normalizedTitle": "Parent and Teens - Who makes the decisions about healthcare and vaccinations?",
       "meta": {
-        "ids": {},
+        "ids": {
+          "pmid": "43263001"
+        },
         "isCanadian": false,
         "isImportant": false,
         "isPHEIC": false
       },
-      "id": "url:r6fqsu"
+      "id": "pmid:43263001"
     },
     {
-      "sourceName": "Gavi",
-      "publisherName": "Gavi, the Vaccine Alliance",
-      "sourceType": "rss",
-      "category": "Gavi",
-      "title": "Ebola survey in DRC reveals what people know and who they trust with their lives - Gavi, the Vaccine Alliance",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdXhFZHZJaGhVRGlMMnphR2wtV2VtVzhZVWhDaXhGQlFNTkZ0dE5ZeEFzV3lMN1YzU3FWbFktaW9tWDZjblNIVkppd1M5bzdocXlkbW1vUDNmUDhldk9MZmpRZUpVaHVCQXNDdE1vZ3paNWtjQTRqV0hzcUh5RUh0aVRSdVdTMldzak45T2pvVzBMUDF2b1NiUEd5aHdsM1h2M0xJUDFMWmd5UQ?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Ebola survey in DRC reveals what people know and who they trust with their lives Gavi, the Vaccine Alliance",
+      "sourceName": "PubMed",
+      "publisherName": "Vaccine",
+      "sourceType": "api",
+      "category": "publication",
+      "title": "Mumps sero-survey pointing to immunity gaps in the Netherlands despite high vaccination coverage.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262998/",
+      "publishedAt": 1798675200000,
+      "summary": "Authors: Wassing KRM. Source: Vaccine.",
       "tags": [
-        "International Organization",
         "Unclassified",
-        "News",
-        "English"
+        "Study",
+        "PubMed"
       ],
-      "score": 1.1,
+      "score": 0.1,
       "sources": [
         {
-          "name": "Gavi",
-          "category": "Gavi",
-          "type": "rss"
+          "name": "PubMed",
+          "category": "publication",
+          "type": "api"
         }
       ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdXhFZHZJaGhVRGlMMnphR2wtV2VtVzhZVWhDaXhGQlFNTkZ0dE5ZeEFzV3lMN1YzU3FWbFktaW9tWDZjblNIVkppd1M5bzdocXlkbW1vUDNmUDhldk9MZmpRZUpVaHVCQXNDdE1vZ3paNWtjQTRqV0hzcUh5RUh0aVRSdVdTMldzak45T2pvVzBMUDF2b1NiUEd5aHdsM1h2M0xJUDFMWmd5UQ?oc=5",
-      "normalizedTitle": "Ebola survey in DRC reveals what people know and who they trust with their lives",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43262998",
+      "normalizedTitle": "Mumps sero-survey pointing to immunity gaps in the Netherlands despite high vaccination coverage.",
       "meta": {
-        "ids": {},
+        "ids": {
+          "pmid": "43262998"
+        },
         "isCanadian": false,
         "isImportant": false,
         "isPHEIC": false
       },
-      "id": "url:t5vjq3"
-    },
-    {
-      "sourceName": "STAT News",
-      "publisherName": "STAT",
-      "sourceType": "rss",
-      "category": "STAT News",
-      "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer - STAT",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXzFJSVRBXzJJQ0lKbDhJelJ0SVI2dGFLZmJnRUQ1STNxVUJ6RGJRN2tvLWtheC1yYkFxaDVKazhZMGZ2N01GZEV1OHBEQ1AxLS1DemFabG1rUktPSW82dkh1U0E5WEpyT3dhUzkxa2UwbW1fVUx0Yk1HQUJqcy1ySjZDQTFTcV9CZnFvYUl1anljbkpxQnptd0VEeGIzWF9zbmFQZ0V3?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer STAT",
-      "tags": [
-        "Unclassified",
-        "News",
-        "English"
-      ],
-      "score": 1.1,
-      "sources": [
-        {
-          "name": "STAT News",
-          "category": "STAT News",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOXzFJSVRBXzJJQ0lKbDhJelJ0SVI2dGFLZmJnRUQ1STNxVUJ6RGJRN2tvLWtheC1yYkFxaDVKazhZMGZ2N01GZEV1OHBEQ1AxLS1DemFabG1rUktPSW82dkh1U0E5WEpyT3dhUzkxa2UwbW1fVUx0Yk1HQUJqcy1ySjZDQTFTcV9CZnFvYUl1anljbkpxQnptd0VEeGIzWF9zbmFQZ0V3?oc=5",
-      "normalizedTitle": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:fowdjz"
-    },
-    {
-      "sourceName": "BioPharma Dive",
-      "publisherName": "BioPharma Dive",
-      "sourceType": "rss",
-      "category": "BioPharma Dive",
-      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer - BioPharma Dive",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTRsZ09UYnhnQV9LT1IyQkFQWnhubWhnSjR4eG1EMFloTGdaNEd6dWhPd0NjZ2FNX1ZxdmVGTy1HUGp4NW9IbFN5WnRrMldTS3hiMWNJTmVuMzd0NWlMeEFQUFVqR0g2YU5tR3I4VU8zNjByT2pGRUR1Nmd2bmRkb3NiSkdULVZhc3VnWVdkNkxoU2FtR2lha3R6eW81YXVKLWx0Sg?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer BioPharma Dive",
-      "tags": [
-        "Unclassified",
-        "News",
-        "English"
-      ],
-      "score": 1.1,
-      "sources": [
-        {
-          "name": "BioPharma Dive",
-          "category": "BioPharma Dive",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTRsZ09UYnhnQV9LT1IyQkFQWnhubWhnSjR4eG1EMFloTGdaNEd6dWhPd0NjZ2FNX1ZxdmVGTy1HUGp4NW9IbFN5WnRrMldTS3hiMWNJTmVuMzd0NWlMeEFQUFVqR0g2YU5tR3I4VU8zNjByT2pGRUR1Nmd2bmRkb3NiSkdULVZhc3VnWVdkNkxoU2FtR2lha3R6eW81YXVKLWx0Sg?oc=5",
-      "normalizedTitle": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:jz5n3l"
-    },
-    {
-      "sourceName": "Gavi",
-      "publisherName": "Gavi, the Vaccine Alliance",
-      "sourceType": "rss",
-      "category": "Gavi",
-      "title": "Magloire Tsongo - Gavi, the Vaccine Alliance",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyeVk5Qjg5eWlFTjRsajFnNG5zOWs5U3gxR0k3dDdzRF9TdUM1Tks0cTc5Ymc4dENyREFaSTRUa3Vsdm03UmpPMVRmUEc2SnRoNWtOd0drak1MdVBGNFJJU1N6d1RyMDlB?oc=5",
-      "publishedAt": 1797494400000,
-      "summary": "Magloire Tsongo Gavi, the Vaccine Alliance",
-      "tags": [
-        "International Organization",
-        "Unclassified",
-        "News",
-        "English"
-      ],
-      "score": 1.1,
-      "sources": [
-        {
-          "name": "Gavi",
-          "category": "Gavi",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyeVk5Qjg5eWlFTjRsajFnNG5zOWs5U3gxR0k3dDdzRF9TdUM1Tks0cTc5Ymc4dENyREFaSTRUa3Vsdm03UmpPMVRmUEc2SnRoNWtOd0drak1MdVBGNFJJU1N6d1RyMDlB?oc=5",
-      "normalizedTitle": "Magloire Tsongo",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:gw0slc"
-    },
-    {
-      "sourceName": "ECDC",
-      "publisherName": "ECDC Vaccine Scheduler",
-      "sourceType": "rss",
-      "category": "ECDC",
-      "title": "Vaccine Scheduler - ECDC Vaccine Scheduler",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXhjU3d1TUU2ejEtNXdGSm9Zb0tZVTVfREh4UWRSSzgxOVhkMGdSNjNYQjZzT01VNm1CLWVtNTMyV1MwN3BLVG02R3gwaWNDa0xZa2Q3bUpkOFRGX1E5WVBBZWVCb19mOWhOLUVCbm9NRERQSHRVQXdqNEVidGk5SkhFMHZCYUY0aE5wWlNSdXNkbGk3SkFCcFd6Y0VJNkI3ZEo3MElQN1Y3eC1VeVVqMzV3?oc=5",
-      "publishedAt": 1797462830000,
-      "summary": "Vaccine Scheduler ECDC Vaccine Scheduler",
-      "tags": [
-        "PH Agency",
-        "Unclassified",
-        "Europe",
-        "English"
-      ],
-      "score": 1.1,
-      "sources": [
-        {
-          "name": "ECDC",
-          "category": "ECDC",
-          "type": "rss"
-        }
-      ],
-      "canonicalUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXhjU3d1TUU2ejEtNXdGSm9Zb0tZVTVfREh4UWRSSzgxOVhkMGdSNjNYQjZzT01VNm1CLWVtNTMyV1MwN3BLVG02R3gwaWNDa0xZa2Q3bUpkOFRGX1E5WVBBZWVCb19mOWhOLUVCbm9NRERQSHRVQXdqNEVidGk5SkhFMHZCYUY0aE5wWlNSdXNkbGk3SkFCcFd6Y0VJNkI3ZEo3MElQN1Y3eC1VeVVqMzV3?oc=5",
-      "normalizedTitle": "Vaccine Scheduler",
-      "meta": {
-        "ids": {},
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "url:iy0w5e"
+      "id": "pmid:43262998"
     },
     {
       "sourceName": "PubMed",
@@ -6009,1615 +5023,1581 @@
         "isPHEIC": false
       },
       "id": "pmid:43239584"
-    },
-    {
-      "sourceName": "PubMed",
-      "publisherName": "Ann Agric Environ Med",
-      "sourceType": "api",
-      "category": "publication",
-      "title": "Socio-economic determinants of childhood vaccination coverage in high-income countries - a scoping review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43256842/",
-      "publishedAt": 1797465600000,
-      "summary": "Authors: Nowicka PM. Source: Ann Agric Environ Med.",
-      "tags": [
-        "Unclassified",
-        "Study",
-        "PubMed"
-      ],
-      "score": 0.1,
-      "sources": [
-        {
-          "name": "PubMed",
-          "category": "publication",
-          "type": "api"
-        }
-      ],
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43256842",
-      "normalizedTitle": "Socio-economic determinants of childhood vaccination coverage in high-income countries - a scoping review.",
-      "meta": {
-        "ids": {
-          "pmid": "43256842"
-        },
-        "isCanadian": false,
-        "isImportant": false,
-        "isPHEIC": false
-      },
-      "id": "pmid:43256842"
     }
   ],
   "scanLog": [
     {
-      "id": 1798750181371.5686,
-      "time": "8:49:41 PM",
+      "id": 1798837997636.1855,
+      "time": "9:13:17 PM",
       "msg": "Querying: Immunize.org",
       "type": "info",
       "name": "Immunize.org"
     },
     {
-      "id": 1798750181405.9417,
-      "time": "8:49:41 PM",
+      "id": 1798837997693.9954,
+      "time": "9:13:17 PM",
       "msg": "Querying: SAGE",
       "type": "info",
       "name": "SAGE"
     },
     {
-      "id": 1798750181406.018,
-      "time": "8:49:41 PM",
+      "id": 1798837997695.4895,
+      "time": "9:13:17 PM",
       "msg": "Querying: ClinicalTrials.gov",
       "type": "info",
       "name": "ClinicalTrials.gov"
     },
     {
-      "id": 1798750181407.0603,
-      "time": "8:49:41 PM",
+      "id": 1798837997696.256,
+      "time": "9:13:17 PM",
       "msg": "Querying: PubMed",
       "type": "info",
       "name": "PubMed"
     },
     {
-      "id": 1798750181409.145,
-      "time": "8:49:41 PM",
+      "id": 1798837997699.7917,
+      "time": "9:13:17 PM",
       "msg": "Querying: medrxiv",
       "type": "info",
       "name": "medrxiv"
     },
     {
-      "id": 1798750181409.3784,
-      "time": "8:49:41 PM",
+      "id": 1798837997700.0527,
+      "time": "9:13:17 PM",
       "msg": "Querying: biorxiv",
       "type": "info",
       "name": "biorxiv"
     },
     {
-      "id": 1798750181410.937,
-      "time": "8:49:41 PM",
+      "id": 1798837997701.0564,
+      "time": "9:13:17 PM",
       "msg": "Querying: CTIS",
       "type": "info",
       "name": "CTIS"
     },
     {
-      "id": 1798750181411.2905,
-      "time": "8:49:41 PM",
+      "id": 1798837997702.818,
+      "time": "9:13:17 PM",
       "msg": "Querying: Amedeo",
       "type": "info",
       "name": "Amedeo"
     },
     {
-      "id": 1798750181411.7068,
-      "time": "8:49:41 PM",
+      "id": 1798837997704.6655,
+      "time": "9:13:17 PM",
       "msg": "Querying: HC DPD (Vaccines)",
       "type": "info",
       "name": "HC DPD (Vaccines)"
     },
     {
-      "id": 1798750181741.149,
-      "time": "8:49:41 PM",
-      "msg": "Success (Raw: 14, Accepted: 2)",
+      "id": 1798837998012.1267,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 13, Accepted: 2)",
       "type": "success",
       "name": "SAGE"
     },
     {
-      "id": 1798750181741.8376,
-      "time": "8:49:41 PM",
+      "id": 1798837998013.5955,
+      "time": "9:13:18 PM",
       "msg": "Querying: ACIP",
       "type": "info",
       "name": "ACIP"
     },
     {
-      "id": 1798750181751.115,
-      "time": "8:49:41 PM",
-      "msg": "Success (Raw: 5, Accepted: 0)",
+      "id": 1798837998025.6958,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 3, Accepted: 0)",
       "type": "success",
       "name": "Immunize.org"
     },
     {
-      "id": 1798750181751.4502,
-      "time": "8:49:41 PM",
+      "id": 1798837998025.9788,
+      "time": "9:13:18 PM",
       "msg": "Querying: VAERS",
       "type": "info",
       "name": "VAERS"
     },
     {
-      "id": 1798750181938.4204,
-      "time": "8:49:41 PM",
-      "msg": "Success (Raw: 1, Accepted: 0)",
-      "type": "success",
-      "name": "CT.gov"
-    },
-    {
-      "id": 1798750181952.1882,
-      "time": "8:49:41 PM",
-      "msg": "Success (Raw: 5, Accepted: 0)",
+      "id": 1798837998236.2117,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 7, Accepted: 0)",
       "type": "success",
       "name": "ACIP"
     },
     {
-      "id": 1798750181952.3342,
-      "time": "8:49:41 PM",
+      "id": 1798837998236.0923,
+      "time": "9:13:18 PM",
       "msg": "Querying: NACI",
       "type": "info",
       "name": "NACI"
     },
     {
-      "id": 1798750181963.351,
-      "time": "8:49:41 PM",
-      "msg": "Success (Raw: 4, Accepted: 0)",
-      "type": "success",
-      "name": "VAERS"
-    },
-    {
-      "id": 1798750181963.834,
-      "time": "8:49:41 PM",
-      "msg": "Querying: JCVI",
-      "type": "info",
-      "name": "JCVI"
-    },
-    {
-      "id": 1798750182134.837,
-      "time": "8:49:42 PM",
-      "msg": "Success (Raw: 4, Accepted: 4)",
-      "type": "success",
-      "name": "NACI"
-    },
-    {
-      "id": 1798750182134.7295,
-      "time": "8:49:42 PM",
-      "msg": "Querying: ATAGI",
-      "type": "info",
-      "name": "ATAGI"
-    },
-    {
-      "id": 1798750182153.0254,
-      "time": "8:49:42 PM",
-      "msg": "Success (Raw: 10, Accepted: 10)",
-      "type": "success",
-      "name": "JCVI"
-    },
-    {
-      "id": 1798750182153.0938,
-      "time": "8:49:42 PM",
-      "msg": "Querying: OIAC",
-      "type": "info",
-      "name": "OIAC"
-    },
-    {
-      "id": 1798750182154.7048,
-      "time": "8:49:42 PM",
+      "id": 1798837998239.8394,
+      "time": "9:13:18 PM",
       "msg": "Success (Raw: 30, Accepted: 0)",
       "type": "success",
       "name": "medrxiv"
     },
     {
-      "id": 1798750182369.56,
-      "time": "8:49:42 PM",
-      "msg": "Success (Raw: 19, Accepted: 4)",
+      "id": 1798837998244.6426,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 2, Accepted: 0)",
+      "type": "success",
+      "name": "VAERS"
+    },
+    {
+      "id": 1798837998244.2493,
+      "time": "9:13:18 PM",
+      "msg": "Querying: JCVI",
+      "type": "info",
+      "name": "JCVI"
+    },
+    {
+      "id": 1798837998650.174,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 48, Accepted: 1)",
+      "type": "success",
+      "name": "HC DPD (Vaccines)"
+    },
+    {
+      "id": 1798837998666.9346,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 4, Accepted: 4)",
+      "type": "success",
+      "name": "NACI"
+    },
+    {
+      "id": 1798837998666.4219,
+      "time": "9:13:18 PM",
+      "msg": "Querying: ATAGI",
+      "type": "info",
+      "name": "ATAGI"
+    },
+    {
+      "id": 1798837998675.6492,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 2, Accepted: 2)",
+      "type": "success",
+      "name": "JCVI"
+    },
+    {
+      "id": 1798837998675.638,
+      "time": "9:13:18 PM",
+      "msg": "Querying: OIAC",
+      "type": "info",
+      "name": "OIAC"
+    },
+    {
+      "id": 1798837998848.4575,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 1, Accepted: 0)",
+      "type": "success",
+      "name": "CT.gov"
+    },
+    {
+      "id": 1798837998879.6208,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 100, Accepted: 44)",
+      "type": "success",
+      "name": "PubMed"
+    },
+    {
+      "id": 1798837998922.9915,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 27, Accepted: 3)",
       "type": "success",
       "name": "ATAGI"
     },
     {
-      "id": 1798750182369.2117,
-      "time": "8:49:42 PM",
+      "id": 1798837998922.0354,
+      "time": "9:13:18 PM",
       "msg": "Querying: VRBPAC",
       "type": "info",
       "name": "VRBPAC"
     },
     {
-      "id": 1798750182390.8862,
-      "time": "8:49:42 PM",
-      "msg": "Success (Raw: 17, Accepted: 1)",
+      "id": 1798837998947.5735,
+      "time": "9:13:18 PM",
+      "msg": "Success (Raw: 18, Accepted: 2)",
       "type": "success",
       "name": "OIAC"
     },
     {
-      "id": 1798750182390.788,
-      "time": "8:49:42 PM",
+      "id": 1798837998947.9443,
+      "time": "9:13:18 PM",
       "msg": "Querying: ICMRA",
       "type": "info",
       "name": "ICMRA"
     },
     {
-      "id": 1798750182518.8901,
-      "time": "8:49:42 PM",
-      "msg": "Success (Raw: 48, Accepted: 0)",
-      "type": "success",
-      "name": "HC DPD (Vaccines)"
-    },
-    {
-      "id": 1798750182569.0046,
-      "time": "8:49:42 PM",
+      "id": 1798837999131.3257,
+      "time": "9:13:19 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "ICMRA"
     },
     {
-      "id": 1798750182569.348,
-      "time": "8:49:42 PM",
+      "id": 1798837999132.5144,
+      "time": "9:13:19 PM",
       "msg": "Querying: WHO-GACVS",
       "type": "info",
       "name": "WHO-GACVS"
     },
     {
-      "id": 1798750182633.5054,
-      "time": "8:49:42 PM",
-      "msg": "Success (Raw: 100, Accepted: 48)",
-      "type": "success",
-      "name": "PubMed"
-    },
-    {
-      "id": 1798750182731.522,
-      "time": "8:49:42 PM",
-      "msg": "Success (Raw: 2, Accepted: 0)",
-      "type": "success",
-      "name": "VRBPAC"
-    },
-    {
-      "id": 1798750182731.2322,
-      "time": "8:49:42 PM",
-      "msg": "Querying: Brighton",
-      "type": "info",
-      "name": "Brighton"
-    },
-    {
-      "id": 1798750182754.9268,
-      "time": "8:49:42 PM",
-      "msg": "Success (Raw: 1, Accepted: 0)",
-      "type": "success",
-      "name": "WHO-GACVS"
-    },
-    {
-      "id": 1798750182754.7986,
-      "time": "8:49:42 PM",
-      "msg": "Querying: WHO",
-      "type": "info",
-      "name": "WHO"
-    },
-    {
-      "id": 1798750182807.4873,
-      "time": "8:49:42 PM",
+      "id": 1798837999136.4175,
+      "time": "9:13:19 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "CTIS"
     },
     {
-      "id": 1798750182872.7449,
-      "time": "8:49:42 PM",
+      "id": 1798837999143.566,
+      "time": "9:13:19 PM",
+      "msg": "Success (Raw: 2, Accepted: 0)",
+      "type": "success",
+      "name": "VRBPAC"
+    },
+    {
+      "id": 1798837999143.3435,
+      "time": "9:13:19 PM",
+      "msg": "Querying: Brighton",
+      "type": "info",
+      "name": "Brighton"
+    },
+    {
+      "id": 1798837999309.2676,
+      "time": "9:13:19 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "Brighton"
     },
     {
-      "id": 1798750182872.761,
-      "time": "8:49:42 PM",
+      "id": 1798837999309.8018,
+      "time": "9:13:19 PM",
       "msg": "Querying: WHO",
       "type": "info",
       "name": "WHO"
     },
     {
-      "id": 1798750183163.2312,
-      "time": "8:49:43 PM",
-      "msg": "Success (Raw: 100, Accepted: 10)",
-      "type": "success",
-      "name": "WHO"
-    },
-    {
-      "id": 1798750183163.6667,
-      "time": "8:49:43 PM",
-      "msg": "Querying: WHO",
-      "type": "info",
-      "name": "WHO"
-    },
-    {
-      "id": 1798750183187.0217,
-      "time": "8:49:43 PM",
-      "msg": "Success (Raw: 48, Accepted: 2)",
-      "type": "success",
-      "name": "WHO"
-    },
-    {
-      "id": 1798750183187.461,
-      "time": "8:49:43 PM",
-      "msg": "Querying: CDC",
-      "type": "info",
-      "name": "CDC"
-    },
-    {
-      "id": 1798750183326.9849,
-      "time": "8:49:43 PM",
+      "id": 1798837999392.1086,
+      "time": "9:13:19 PM",
       "msg": "Success (Raw: 1, Accepted: 0)",
       "type": "success",
+      "name": "WHO-GACVS"
+    },
+    {
+      "id": 1798837999392.4893,
+      "time": "9:13:19 PM",
+      "msg": "Querying: WHO",
+      "type": "info",
       "name": "WHO"
     },
     {
-      "id": 1798750183326.632,
-      "time": "8:49:43 PM",
-      "msg": "Querying: CDC",
-      "type": "info",
-      "name": "CDC"
-    },
-    {
-      "id": 1798750183483.145,
-      "time": "8:49:43 PM",
-      "msg": "Success (Raw: 42, Accepted: 4)",
+      "id": 1798837999670.9316,
+      "time": "9:13:19 PM",
+      "msg": "Success (Raw: 47, Accepted: 2)",
       "type": "success",
-      "name": "CDC"
+      "name": "WHO"
     },
     {
-      "id": 1798750183483.949,
-      "time": "8:49:43 PM",
-      "msg": "Querying: CDC",
+      "id": 1798837999671.68,
+      "time": "9:13:19 PM",
+      "msg": "Querying: WHO",
       "type": "info",
-      "name": "CDC"
+      "name": "WHO"
     },
     {
-      "id": 1798750183495.7756,
-      "time": "8:49:43 PM",
+      "id": 1798837999672.533,
+      "time": "9:13:19 PM",
       "msg": "API Failure: HTTP 503",
       "type": "error",
       "name": "Amedeo"
     },
     {
-      "id": 1798750183513.0254,
-      "time": "8:49:43 PM",
-      "msg": "Success (Raw: 4, Accepted: 0)",
+      "id": 1798837999795.0815,
+      "time": "9:13:19 PM",
+      "msg": "Success (Raw: 100, Accepted: 10)",
+      "type": "success",
+      "name": "WHO"
+    },
+    {
+      "id": 1798837999795.6816,
+      "time": "9:13:19 PM",
+      "msg": "Querying: CDC",
+      "type": "info",
+      "name": "CDC"
+    },
+    {
+      "id": 1798838000079.8225,
+      "time": "9:13:20 PM",
+      "msg": "Success (Raw: 40, Accepted: 4)",
       "type": "success",
       "name": "CDC"
     },
     {
-      "id": 1798750183513.2031,
-      "time": "8:49:43 PM",
-      "msg": "Querying: ECDC",
+      "id": 1798838000079.9458,
+      "time": "9:13:20 PM",
+      "msg": "Querying: CDC",
       "type": "info",
-      "name": "ECDC"
+      "name": "CDC"
     },
     {
-      "id": 1798750183634.249,
-      "time": "8:49:43 PM",
-      "msg": "Success (Raw: 4, Accepted: 0)",
+      "id": 1798838000083.1794,
+      "time": "9:13:20 PM",
+      "msg": "Success (Raw: 1, Accepted: 0)",
+      "type": "success",
+      "name": "WHO"
+    },
+    {
+      "id": 1798838000083.0027,
+      "time": "9:13:20 PM",
+      "msg": "Querying: CDC",
+      "type": "info",
+      "name": "CDC"
+    },
+    {
+      "id": 1798838000291.8171,
+      "time": "9:13:20 PM",
+      "msg": "Success (Raw: 5, Accepted: 0)",
       "type": "success",
       "name": "CDC"
     },
     {
-      "id": 1798750183634.5332,
-      "time": "8:49:43 PM",
+      "id": 1798838000291.3447,
+      "time": "9:13:20 PM",
       "msg": "Querying: ECDC",
       "type": "info",
       "name": "ECDC"
     },
     {
-      "id": 1798750183693.454,
-      "time": "8:49:43 PM",
-      "msg": "Success (Raw: 5, Accepted: 2)",
+      "id": 1798838000308.672,
+      "time": "9:13:20 PM",
+      "msg": "Success (Raw: 5, Accepted: 0)",
       "type": "success",
-      "name": "ECDC"
+      "name": "CDC"
     },
     {
-      "id": 1798750183693.3877,
-      "time": "8:49:43 PM",
+      "id": 1798838000308.3728,
+      "time": "9:13:20 PM",
       "msg": "Querying: ECDC",
       "type": "info",
       "name": "ECDC"
     },
     {
-      "id": 1798750183832.8557,
-      "time": "8:49:43 PM",
+      "id": 1798838000486.8096,
+      "time": "9:13:20 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "ECDC"
     },
     {
-      "id": 1798750183832.1997,
-      "time": "8:49:43 PM",
-      "msg": "Querying: UKHSA",
+      "id": 1798838000486.3923,
+      "time": "9:13:20 PM",
+      "msg": "Querying: ECDC",
       "type": "info",
-      "name": "UKHSA"
+      "name": "ECDC"
     },
     {
-      "id": 1798750183859.5173,
-      "time": "8:49:43 PM",
-      "msg": "Success (Raw: 1, Accepted: 1)",
+      "id": 1798838000536.8745,
+      "time": "9:13:20 PM",
+      "msg": "Success (Raw: 4, Accepted: 1)",
       "type": "success",
       "name": "ECDC"
     },
     {
-      "id": 1798750183859.9458,
-      "time": "8:49:43 PM",
+      "id": 1798838000536.243,
+      "time": "9:13:20 PM",
       "msg": "Querying: UKHSA",
       "type": "info",
       "name": "UKHSA"
     },
     {
-      "id": 1798750184058.9495,
-      "time": "8:49:44 PM",
-      "msg": "Success (Raw: 15, Accepted: 3)",
+      "id": 1798838000639.7512,
+      "time": "9:13:20 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
-      "name": "UKHSA"
+      "name": "ECDC"
     },
     {
-      "id": 1798750184058.9011,
-      "time": "8:49:44 PM",
+      "id": 1798838000639.7695,
+      "time": "9:13:20 PM",
       "msg": "Querying: UKHSA",
       "type": "info",
       "name": "UKHSA"
     },
     {
-      "id": 1798750184140.3372,
-      "time": "8:49:44 PM",
-      "msg": "Success (Raw: 26, Accepted: 11)",
+      "id": 1798838000824.2036,
+      "time": "9:13:20 PM",
+      "msg": "Success (Raw: 30, Accepted: 3)",
       "type": "success",
       "name": "UKHSA"
     },
     {
-      "id": 1798750184140.3667,
-      "time": "8:49:44 PM",
+      "id": 1798838000824.7622,
+      "time": "9:13:20 PM",
+      "msg": "Querying: UKHSA",
+      "type": "info",
+      "name": "UKHSA"
+    },
+    {
+      "id": 1798838000861.0503,
+      "time": "9:13:20 PM",
+      "msg": "Success (Raw: 10, Accepted: 2)",
+      "type": "success",
+      "name": "UKHSA"
+    },
+    {
+      "id": 1798838000861.7747,
+      "time": "9:13:20 PM",
       "msg": "Querying: Africa CDC",
       "type": "info",
       "name": "Africa CDC"
     },
     {
-      "id": 1798750184285.6533,
-      "time": "8:49:44 PM",
+      "id": 1798838001017.9487,
+      "time": "9:13:21 PM",
       "msg": "Success (Raw: 2, Accepted: 0)",
       "type": "success",
       "name": "UKHSA"
     },
     {
-      "id": 1798750184285.3398,
-      "time": "8:49:44 PM",
+      "id": 1798838001017.5818,
+      "time": "9:13:21 PM",
       "msg": "Querying: Africa CDC",
       "type": "info",
       "name": "Africa CDC"
     },
     {
-      "id": 1798750184380.725,
-      "time": "8:49:44 PM",
-      "msg": "Success (Raw: 22, Accepted: 0)",
+      "id": 1798838001075.4553,
+      "time": "9:13:21 PM",
+      "msg": "Success (Raw: 21, Accepted: 0)",
       "type": "success",
       "name": "Africa CDC"
     },
     {
-      "id": 1798750184380.8113,
-      "time": "8:49:44 PM",
+      "id": 1798838001075.5815,
+      "time": "9:13:21 PM",
       "msg": "Querying: Africa CDC",
       "type": "info",
       "name": "Africa CDC"
     },
     {
-      "id": 1798750184491.9277,
-      "time": "8:49:44 PM",
+      "id": 1798838001222.8684,
+      "time": "9:13:21 PM",
       "msg": "Success (Raw: 2, Accepted: 0)",
       "type": "success",
       "name": "Africa CDC"
     },
     {
-      "id": 1798750184491.2617,
-      "time": "8:49:44 PM",
+      "id": 1798838001222.1816,
+      "time": "9:13:21 PM",
       "msg": "Querying: FDA",
       "type": "info",
       "name": "FDA"
     },
     {
-      "id": 1798750184531.9653,
-      "time": "8:49:44 PM",
+      "id": 1798838001249.2224,
+      "time": "9:13:21 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "Africa CDC"
     },
     {
-      "id": 1798750184531.913,
-      "time": "8:49:44 PM",
+      "id": 1798838001249.3064,
+      "time": "9:13:21 PM",
       "msg": "Querying: FDA",
       "type": "info",
       "name": "FDA"
     },
     {
-      "id": 1798750184670.365,
-      "time": "8:49:44 PM",
-      "msg": "Success (Raw: 12, Accepted: 0)",
+      "id": 1798838001443.5283,
+      "time": "9:13:21 PM",
+      "msg": "Success (Raw: 13, Accepted: 0)",
       "type": "success",
       "name": "FDA"
     },
     {
-      "id": 1798750184670.3772,
-      "time": "8:49:44 PM",
+      "id": 1798838001443.7073,
+      "time": "9:13:21 PM",
       "msg": "Querying: FDA",
       "type": "info",
       "name": "FDA"
     },
     {
-      "id": 1798750184727.9517,
-      "time": "8:49:44 PM",
+      "id": 1798838001467.9407,
+      "time": "9:13:21 PM",
       "msg": "Success (Raw: 14, Accepted: 0)",
       "type": "success",
       "name": "FDA"
     },
     {
-      "id": 1798750184727.658,
-      "time": "8:49:44 PM",
+      "id": 1798838001467.3828,
+      "time": "9:13:21 PM",
       "msg": "Querying: EMA",
       "type": "info",
       "name": "EMA"
     },
     {
-      "id": 1798750184804.0215,
-      "time": "8:49:44 PM",
-      "msg": "Success (Raw: 30, Accepted: 0)",
-      "type": "success",
-      "name": "biorxiv"
-    },
-    {
-      "id": 1798750184844.8557,
-      "time": "8:49:44 PM",
-      "msg": "Success (Raw: 9, Accepted: 0)",
+      "id": 1798838001620.8435,
+      "time": "9:13:21 PM",
+      "msg": "Success (Raw: 7, Accepted: 0)",
       "type": "success",
       "name": "FDA"
     },
     {
-      "id": 1798750184844.585,
-      "time": "8:49:44 PM",
+      "id": 1798838001620.492,
+      "time": "9:13:21 PM",
       "msg": "Querying: EMA",
       "type": "info",
       "name": "EMA"
     },
     {
-      "id": 1798750184903.9392,
-      "time": "8:49:44 PM",
-      "msg": "Success (Raw: 2, Accepted: 1)",
+      "id": 1798838001657.2222,
+      "time": "9:13:21 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "EMA"
     },
     {
-      "id": 1798750184903.242,
-      "time": "8:49:44 PM",
+      "id": 1798838001657.3132,
+      "time": "9:13:21 PM",
       "msg": "Querying: EMA",
       "type": "info",
       "name": "EMA"
     },
     {
-      "id": 1798750185005.576,
-      "time": "8:49:45 PM",
-      "msg": "Success (Raw: 2, Accepted: 1)",
-      "type": "success",
-      "name": "EMA"
-    },
-    {
-      "id": 1798750185005.0315,
-      "time": "8:49:45 PM",
-      "msg": "Querying: MHRA",
-      "type": "info",
-      "name": "MHRA"
-    },
-    {
-      "id": 1798750185046.6104,
-      "time": "8:49:45 PM",
+      "id": 1798838001811.2405,
+      "time": "9:13:21 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "EMA"
     },
     {
-      "id": 1798750185046.9897,
-      "time": "8:49:45 PM",
+      "id": 1798838001811.2014,
+      "time": "9:13:21 PM",
       "msg": "Querying: MHRA",
       "type": "info",
       "name": "MHRA"
     },
     {
-      "id": 1798750185165.0483,
-      "time": "8:49:45 PM",
+      "id": 1798838001815.2417,
+      "time": "9:13:21 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
-      "name": "MHRA"
+      "name": "EMA"
     },
     {
-      "id": 1798750185165.7703,
-      "time": "8:49:45 PM",
+      "id": 1798838001815.2124,
+      "time": "9:13:21 PM",
       "msg": "Querying: MHRA",
       "type": "info",
       "name": "MHRA"
     },
     {
-      "id": 1798750185309.8135,
-      "time": "8:49:45 PM",
+      "id": 1798838001978.3198,
+      "time": "9:13:21 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "MHRA"
     },
     {
-      "id": 1798750185309.566,
-      "time": "8:49:45 PM",
-      "msg": "Querying: Health Canada",
+      "id": 1798838001978.602,
+      "time": "9:13:21 PM",
+      "msg": "Querying: MHRA",
       "type": "info",
-      "name": "Health Canada"
+      "name": "MHRA"
     },
     {
-      "id": 1798750185330.3213,
-      "time": "8:49:45 PM",
+      "id": 1798838001996.047,
+      "time": "9:13:21 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "MHRA"
     },
     {
-      "id": 1798750185330.4917,
-      "time": "8:49:45 PM",
+      "id": 1798838001996.4143,
+      "time": "9:13:21 PM",
       "msg": "Querying: Health Canada",
       "type": "info",
       "name": "Health Canada"
     },
     {
-      "id": 1798750185487.9016,
-      "time": "8:49:45 PM",
+      "id": 1798838002181.1992,
+      "time": "9:13:22 PM",
       "msg": "Success (Raw: 8, Accepted: 3)",
       "type": "success",
       "name": "Health Canada"
     },
     {
-      "id": 1798750185487.3462,
-      "time": "8:49:45 PM",
+      "id": 1798838002181.0002,
+      "time": "9:13:22 PM",
       "msg": "Querying: Health Canada",
       "type": "info",
       "name": "Health Canada"
     },
     {
-      "id": 1798750185499.764,
-      "time": "8:49:45 PM",
+      "id": 1798838002403.247,
+      "time": "9:13:22 PM",
       "msg": "Success (Raw: 7, Accepted: 3)",
       "type": "success",
       "name": "Health Canada"
     },
     {
-      "id": 1798750185499.8267,
-      "time": "8:49:45 PM",
-      "msg": "Querying: TGA",
+      "id": 1798838002403.1292,
+      "time": "9:13:22 PM",
+      "msg": "Querying: Health Canada",
       "type": "info",
-      "name": "TGA"
+      "name": "Health Canada"
     },
     {
-      "id": 1798750185657.5356,
-      "time": "8:49:45 PM",
+      "id": 1798838002598.9587,
+      "time": "9:13:22 PM",
       "msg": "Success (Raw: 4, Accepted: 1)",
       "type": "success",
       "name": "Health Canada"
     },
     {
-      "id": 1798750185657.3813,
-      "time": "8:49:45 PM",
+      "id": 1798838002598.3926,
+      "time": "9:13:22 PM",
       "msg": "Querying: TGA",
       "type": "info",
       "name": "TGA"
     },
     {
-      "id": 1798750185690.8245,
-      "time": "8:49:45 PM",
-      "msg": "Success (Raw: 1, Accepted: 1)",
+      "id": 1798838002600.0203,
+      "time": "9:13:22 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
-      "name": "TGA"
+      "name": "MHRA"
     },
     {
-      "id": 1798750185690.8953,
-      "time": "8:49:45 PM",
+      "id": 1798838002601.989,
+      "time": "9:13:22 PM",
       "msg": "Querying: TGA",
       "type": "info",
       "name": "TGA"
     },
     {
-      "id": 1798750185814.1052,
-      "time": "8:49:45 PM",
+      "id": 1798838002770.1055,
+      "time": "9:13:22 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "TGA"
     },
     {
-      "id": 1798750185814.8914,
-      "time": "8:49:45 PM",
-      "msg": "Querying: CIDRAP",
+      "id": 1798838002770.1,
+      "time": "9:13:22 PM",
+      "msg": "Querying: TGA",
       "type": "info",
-      "name": "CIDRAP"
+      "name": "TGA"
     },
     {
-      "id": 1798750185837.9673,
-      "time": "8:49:45 PM",
+      "id": 1798838002784.733,
+      "time": "9:13:22 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "TGA"
     },
     {
-      "id": 1798750185837.475,
-      "time": "8:49:45 PM",
+      "id": 1798838002784.0244,
+      "time": "9:13:22 PM",
       "msg": "Querying: CIDRAP",
       "type": "info",
       "name": "CIDRAP"
     },
     {
-      "id": 1798750186023.8198,
-      "time": "8:49:46 PM",
-      "msg": "Success (Raw: 7, Accepted: 2)",
+      "id": 1798838002946.703,
+      "time": "9:13:22 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
-      "name": "CIDRAP"
+      "name": "TGA"
     },
     {
-      "id": 1798750186023.6829,
-      "time": "8:49:46 PM",
+      "id": 1798838002946.9207,
+      "time": "9:13:22 PM",
       "msg": "Querying: CIDRAP",
       "type": "info",
       "name": "CIDRAP"
     },
     {
-      "id": 1798750186151.469,
-      "time": "8:49:46 PM",
-      "msg": "Success (Raw: 76, Accepted: 13)",
+      "id": 1798838003106.9402,
+      "time": "9:13:23 PM",
+      "msg": "Success (Raw: 63, Accepted: 9)",
       "type": "success",
       "name": "CIDRAP"
     },
     {
-      "id": 1798750186151.5027,
-      "time": "8:49:46 PM",
+      "id": 1798838003106.6042,
+      "time": "9:13:23 PM",
+      "msg": "Querying: CIDRAP",
+      "type": "info",
+      "name": "CIDRAP"
+    },
+    {
+      "id": 1798838003183.3218,
+      "time": "9:13:23 PM",
+      "msg": "Success (Raw: 8, Accepted: 2)",
+      "type": "success",
+      "name": "CIDRAP"
+    },
+    {
+      "id": 1798838003183.5647,
+      "time": "9:13:23 PM",
       "msg": "Querying: Reuters",
       "type": "info",
       "name": "Reuters"
     },
     {
-      "id": 1798750186193.9128,
-      "time": "8:49:46 PM",
+      "id": 1798838003300.822,
+      "time": "9:13:23 PM",
       "msg": "Success (Raw: 2, Accepted: 0)",
       "type": "success",
       "name": "CIDRAP"
     },
     {
-      "id": 1798750186193.466,
-      "time": "8:49:46 PM",
+      "id": 1798838003300.3088,
+      "time": "9:13:23 PM",
       "msg": "Querying: Reuters",
       "type": "info",
       "name": "Reuters"
     },
     {
-      "id": 1798750186462.4148,
-      "time": "8:49:46 PM",
-      "msg": "Success (Raw: 92, Accepted: 5)",
+      "id": 1798838003550.2334,
+      "time": "9:13:23 PM",
+      "msg": "Success (Raw: 85, Accepted: 5)",
       "type": "success",
       "name": "Reuters"
     },
     {
-      "id": 1798750186462.159,
-      "time": "8:49:46 PM",
+      "id": 1798838003550.2014,
+      "time": "9:13:23 PM",
       "msg": "Querying: Reuters",
       "type": "info",
       "name": "Reuters"
     },
     {
-      "id": 1798750186465.569,
-      "time": "8:49:46 PM",
-      "msg": "Success (Raw: 5, Accepted: 0)",
+      "id": 1798838003557.707,
+      "time": "9:13:23 PM",
+      "msg": "Success (Raw: 3, Accepted: 0)",
       "type": "success",
       "name": "Reuters"
     },
     {
-      "id": 1798750186465.0293,
-      "time": "8:49:46 PM",
+      "id": 1798838003557.1687,
+      "time": "9:13:23 PM",
       "msg": "Querying: BMJ",
       "type": "info",
       "name": "BMJ"
     },
     {
-      "id": 1798750186615.3772,
-      "time": "8:49:46 PM",
+      "id": 1798838003754.3076,
+      "time": "9:13:23 PM",
       "msg": "Success (Raw: 1, Accepted: 0)",
       "type": "success",
       "name": "Reuters"
     },
     {
-      "id": 1798750186615.945,
-      "time": "8:49:46 PM",
+      "id": 1798838003754.1763,
+      "time": "9:13:23 PM",
       "msg": "Querying: BMJ",
       "type": "info",
       "name": "BMJ"
     },
     {
-      "id": 1798750186761.3555,
-      "time": "8:49:46 PM",
-      "msg": "Success (Raw: 37, Accepted: 10)",
+      "id": 1798838003871.1963,
+      "time": "9:13:23 PM",
+      "msg": "Success (Raw: 40, Accepted: 10)",
       "type": "success",
       "name": "BMJ"
     },
     {
-      "id": 1798750186761.65,
-      "time": "8:49:46 PM",
+      "id": 1798838003872.2334,
+      "time": "9:13:23 PM",
       "msg": "Querying: BMJ",
       "type": "info",
       "name": "BMJ"
     },
     {
-      "id": 1798750186940.343,
-      "time": "8:49:46 PM",
-      "msg": "Success (Raw: 14, Accepted: 6)",
+      "id": 1798838004039.9668,
+      "time": "9:13:24 PM",
+      "msg": "Success (Raw: 14, Accepted: 8)",
       "type": "success",
       "name": "BMJ"
     },
     {
-      "id": 1798750186940.9414,
-      "time": "8:49:46 PM",
+      "id": 1798838004039.2375,
+      "time": "9:13:24 PM",
       "msg": "Querying: Lancet",
       "type": "info",
       "name": "Lancet"
     },
     {
-      "id": 1798750187008.6355,
-      "time": "8:49:47 PM",
-      "msg": "Success (Raw: 6, Accepted: 1)",
+      "id": 1798838004047.258,
+      "time": "9:13:24 PM",
+      "msg": "Success (Raw: 3, Accepted: 0)",
       "type": "success",
       "name": "BMJ"
     },
     {
-      "id": 1798750187008.608,
-      "time": "8:49:47 PM",
+      "id": 1798838004047.6538,
+      "time": "9:13:24 PM",
       "msg": "Querying: Lancet",
       "type": "info",
       "name": "Lancet"
     },
     {
-      "id": 1798750187143.4268,
-      "time": "8:49:47 PM",
-      "msg": "Success (Raw: 40, Accepted: 4)",
-      "type": "success",
-      "name": "Lancet"
-    },
-    {
-      "id": 1798750187143.1768,
-      "time": "8:49:47 PM",
-      "msg": "Querying: Lancet",
-      "type": "info",
-      "name": "Lancet"
-    },
-    {
-      "id": 1798750187186.584,
-      "time": "8:49:47 PM",
+      "id": 1798838004249.2163,
+      "time": "9:13:24 PM",
       "msg": "Success (Raw: 6, Accepted: 0)",
       "type": "success",
       "name": "Lancet"
     },
     {
-      "id": 1798750187186.7546,
-      "time": "8:49:47 PM",
+      "id": 1798838004249.056,
+      "time": "9:13:24 PM",
+      "msg": "Querying: Lancet",
+      "type": "info",
+      "name": "Lancet"
+    },
+    {
+      "id": 1798838004293.522,
+      "time": "9:13:24 PM",
+      "msg": "Success (Raw: 32, Accepted: 4)",
+      "type": "success",
+      "name": "Lancet"
+    },
+    {
+      "id": 1798838004293.2737,
+      "time": "9:13:24 PM",
       "msg": "Querying: NEJM",
       "type": "info",
       "name": "NEJM"
     },
     {
-      "id": 1798750187277.01,
-      "time": "8:49:47 PM",
+      "id": 1798838004431.2334,
+      "time": "9:13:24 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "Lancet"
     },
     {
-      "id": 1798750187277.9626,
-      "time": "8:49:47 PM",
+      "id": 1798838004431.804,
+      "time": "9:13:24 PM",
       "msg": "Querying: NEJM",
       "type": "info",
       "name": "NEJM"
     },
     {
-      "id": 1798750187405.2642,
-      "time": "8:49:47 PM",
-      "msg": "Success (Raw: 16, Accepted: 1)",
+      "id": 1798838004516.0034,
+      "time": "9:13:24 PM",
+      "msg": "Success (Raw: 4, Accepted: 1)",
       "type": "success",
       "name": "NEJM"
     },
     {
-      "id": 1798750187405.6482,
-      "time": "8:49:47 PM",
+      "id": 1798838004516.065,
+      "time": "9:13:24 PM",
       "msg": "Querying: NEJM",
       "type": "info",
       "name": "NEJM"
     },
     {
-      "id": 1798750187437.9653,
-      "time": "8:49:47 PM",
-      "msg": "Success (Raw: 5, Accepted: 0)",
-      "type": "success",
-      "name": "NEJM"
-    },
-    {
-      "id": 1798750187437.1846,
-      "time": "8:49:47 PM",
-      "msg": "Querying: JAMA",
-      "type": "info",
-      "name": "JAMA"
-    },
-    {
-      "id": 1798750187551.8628,
-      "time": "8:49:47 PM",
-      "msg": "Success (Raw: 0, Accepted: 0)",
-      "type": "success",
-      "name": "NEJM"
-    },
-    {
-      "id": 1798750187551.12,
-      "time": "8:49:47 PM",
-      "msg": "Querying: JAMA",
-      "type": "info",
-      "name": "JAMA"
-    },
-    {
-      "id": 1798750187626.1824,
-      "time": "8:49:47 PM",
-      "msg": "Success (Raw: 31, Accepted: 2)",
-      "type": "success",
-      "name": "JAMA"
-    },
-    {
-      "id": 1798750187626.294,
-      "time": "8:49:47 PM",
-      "msg": "Querying: JAMA",
-      "type": "info",
-      "name": "JAMA"
-    },
-    {
-      "id": 1798750187746.6191,
-      "time": "8:49:47 PM",
-      "msg": "Success (Raw: 27, Accepted: 1)",
-      "type": "success",
-      "name": "JAMA"
-    },
-    {
-      "id": 1798750187746.733,
-      "time": "8:49:47 PM",
-      "msg": "Querying: Nature",
-      "type": "info",
-      "name": "Nature"
-    },
-    {
-      "id": 1798750187800.9785,
-      "time": "8:49:47 PM",
-      "msg": "Success (Raw: 2, Accepted: 0)",
-      "type": "success",
-      "name": "JAMA"
-    },
-    {
-      "id": 1798750187800.907,
-      "time": "8:49:47 PM",
-      "msg": "Querying: Nature",
-      "type": "info",
-      "name": "Nature"
-    },
-    {
-      "id": 1798750187987.0337,
-      "time": "8:49:47 PM",
-      "msg": "Success (Raw: 12, Accepted: 2)",
-      "type": "success",
-      "name": "Nature"
-    },
-    {
-      "id": 1798750187987.106,
-      "time": "8:49:47 PM",
-      "msg": "Querying: Nature",
-      "type": "info",
-      "name": "Nature"
-    },
-    {
-      "id": 1798750187995.6074,
-      "time": "8:49:47 PM",
-      "msg": "Success (Raw: 17, Accepted: 1)",
-      "type": "success",
-      "name": "Nature"
-    },
-    {
-      "id": 1798750187995.5154,
-      "time": "8:49:47 PM",
-      "msg": "Querying: Science",
-      "type": "info",
-      "name": "Science"
-    },
-    {
-      "id": 1798750188157.7354,
-      "time": "8:49:48 PM",
-      "msg": "Success (Raw: 2, Accepted: 1)",
-      "type": "success",
-      "name": "Nature"
-    },
-    {
-      "id": 1798750188157.7126,
-      "time": "8:49:48 PM",
-      "msg": "Querying: Science",
-      "type": "info",
-      "name": "Science"
-    },
-    {
-      "id": 1798750188170.6267,
-      "time": "8:49:48 PM",
-      "msg": "Success (Raw: 8, Accepted: 1)",
-      "type": "success",
-      "name": "Science"
-    },
-    {
-      "id": 1798750188170.6013,
-      "time": "8:49:48 PM",
-      "msg": "Querying: Science",
-      "type": "info",
-      "name": "Science"
-    },
-    {
-      "id": 1798750188298.3325,
-      "time": "8:49:48 PM",
-      "msg": "Success (Raw: 0, Accepted: 0)",
-      "type": "success",
-      "name": "Science"
-    },
-    {
-      "id": 1798750188298.1665,
-      "time": "8:49:48 PM",
-      "msg": "Querying: Cell",
-      "type": "info",
-      "name": "Cell"
-    },
-    {
-      "id": 1798750188363.8765,
-      "time": "8:49:48 PM",
-      "msg": "Success (Raw: 0, Accepted: 0)",
-      "type": "success",
-      "name": "Science"
-    },
-    {
-      "id": 1798750188363.5193,
-      "time": "8:49:48 PM",
-      "msg": "Querying: Cell",
-      "type": "info",
-      "name": "Cell"
-    },
-    {
-      "id": 1798750188523.1685,
-      "time": "8:49:48 PM",
-      "msg": "Success (Raw: 2, Accepted: 0)",
-      "type": "success",
-      "name": "Cell"
-    },
-    {
-      "id": 1798750188523.5166,
-      "time": "8:49:48 PM",
-      "msg": "Querying: Cell",
-      "type": "info",
-      "name": "Cell"
-    },
-    {
-      "id": 1798750188526.4368,
-      "time": "8:49:48 PM",
-      "msg": "Success (Raw: 7, Accepted: 1)",
-      "type": "success",
-      "name": "Cell"
-    },
-    {
-      "id": 1798750188526.1157,
-      "time": "8:49:48 PM",
-      "msg": "Querying: IDSA",
-      "type": "info",
-      "name": "IDSA"
-    },
-    {
-      "id": 1798750188674.4377,
-      "time": "8:49:48 PM",
+      "id": 1798838004604.5146,
+      "time": "9:13:24 PM",
       "msg": "Success (Raw: 1, Accepted: 0)",
       "type": "success",
+      "name": "NEJM"
+    },
+    {
+      "id": 1798838004604.3777,
+      "time": "9:13:24 PM",
+      "msg": "Querying: JAMA",
+      "type": "info",
+      "name": "JAMA"
+    },
+    {
+      "id": 1798838004694.012,
+      "time": "9:13:24 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
+      "type": "success",
+      "name": "NEJM"
+    },
+    {
+      "id": 1798838004695.037,
+      "time": "9:13:24 PM",
+      "msg": "Querying: JAMA",
+      "type": "info",
+      "name": "JAMA"
+    },
+    {
+      "id": 1798838004850.1013,
+      "time": "9:13:24 PM",
+      "msg": "Success (Raw: 28, Accepted: 2)",
+      "type": "success",
+      "name": "JAMA"
+    },
+    {
+      "id": 1798838004850.507,
+      "time": "9:13:24 PM",
+      "msg": "Querying: JAMA",
+      "type": "info",
+      "name": "JAMA"
+    },
+    {
+      "id": 1798838004922.6265,
+      "time": "9:13:24 PM",
+      "msg": "Success (Raw: 23, Accepted: 1)",
+      "type": "success",
+      "name": "JAMA"
+    },
+    {
+      "id": 1798838004923.3599,
+      "time": "9:13:24 PM",
+      "msg": "Querying: Nature",
+      "type": "info",
+      "name": "Nature"
+    },
+    {
+      "id": 1798838005046.941,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 3, Accepted: 0)",
+      "type": "success",
+      "name": "JAMA"
+    },
+    {
+      "id": 1798838005046.3013,
+      "time": "9:13:25 PM",
+      "msg": "Querying: Nature",
+      "type": "info",
+      "name": "Nature"
+    },
+    {
+      "id": 1798838005146.41,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 10, Accepted: 1)",
+      "type": "success",
+      "name": "Nature"
+    },
+    {
+      "id": 1798838005146.9663,
+      "time": "9:13:25 PM",
+      "msg": "Querying: Nature",
+      "type": "info",
+      "name": "Nature"
+    },
+    {
+      "id": 1798838005256.5505,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 10, Accepted: 1)",
+      "type": "success",
+      "name": "Nature"
+    },
+    {
+      "id": 1798838005256.1726,
+      "time": "9:13:25 PM",
+      "msg": "Querying: Science",
+      "type": "info",
+      "name": "Science"
+    },
+    {
+      "id": 1798838005354.6196,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 1, Accepted: 0)",
+      "type": "success",
+      "name": "Nature"
+    },
+    {
+      "id": 1798838005354.1233,
+      "time": "9:13:25 PM",
+      "msg": "Querying: Science",
+      "type": "info",
+      "name": "Science"
+    },
+    {
+      "id": 1798838005449.9155,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 7, Accepted: 0)",
+      "type": "success",
+      "name": "Science"
+    },
+    {
+      "id": 1798838005450.0896,
+      "time": "9:13:25 PM",
+      "msg": "Querying: Science",
+      "type": "info",
+      "name": "Science"
+    },
+    {
+      "id": 1798838005528.8433,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
+      "type": "success",
+      "name": "Science"
+    },
+    {
+      "id": 1798838005528.6582,
+      "time": "9:13:25 PM",
+      "msg": "Querying: Cell",
+      "type": "info",
       "name": "Cell"
     },
     {
-      "id": 1798750188674.516,
-      "time": "8:49:48 PM",
+      "id": 1798838005580.012,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 30, Accepted: 0)",
+      "type": "success",
+      "name": "biorxiv"
+    },
+    {
+      "id": 1798838005611.3293,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
+      "type": "success",
+      "name": "Science"
+    },
+    {
+      "id": 1798838005611.277,
+      "time": "9:13:25 PM",
+      "msg": "Querying: Cell",
+      "type": "info",
+      "name": "Cell"
+    },
+    {
+      "id": 1798838005771.675,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 5, Accepted: 1)",
+      "type": "success",
+      "name": "Cell"
+    },
+    {
+      "id": 1798838005771.7065,
+      "time": "9:13:25 PM",
+      "msg": "Querying: Cell",
+      "type": "info",
+      "name": "Cell"
+    },
+    {
+      "id": 1798838005779.3684,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 2, Accepted: 0)",
+      "type": "success",
+      "name": "Cell"
+    },
+    {
+      "id": 1798838005779.283,
+      "time": "9:13:25 PM",
       "msg": "Querying: IDSA",
       "type": "info",
       "name": "IDSA"
     },
     {
-      "id": 1798750188692.191,
-      "time": "8:49:48 PM",
-      "msg": "Success (Raw: 11, Accepted: 0)",
+      "id": 1798838005939.2688,
+      "time": "9:13:25 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
+      "type": "success",
+      "name": "Cell"
+    },
+    {
+      "id": 1798838005939.0498,
+      "time": "9:13:25 PM",
+      "msg": "Querying: IDSA",
+      "type": "info",
+      "name": "IDSA"
+    },
+    {
+      "id": 1798838006000.8567,
+      "time": "9:13:26 PM",
+      "msg": "Success (Raw: 10, Accepted: 0)",
       "type": "success",
       "name": "IDSA"
     },
     {
-      "id": 1798750188692.774,
-      "time": "8:49:48 PM",
+      "id": 1798838006000.1504,
+      "time": "9:13:26 PM",
       "msg": "Querying: IDSA",
       "type": "info",
       "name": "IDSA"
     },
     {
-      "id": 1798750188917.3308,
-      "time": "8:49:48 PM",
+      "id": 1798838006103.1055,
+      "time": "9:13:26 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "IDSA"
     },
     {
-      "id": 1798750188917.2026,
-      "time": "8:49:48 PM",
+      "id": 1798838006103.3518,
+      "time": "9:13:26 PM",
       "msg": "Querying: STIKO",
       "type": "info",
       "name": "STIKO"
     },
     {
-      "id": 1798750188976.5627,
-      "time": "8:49:48 PM",
-      "msg": "Success (Raw: 9, Accepted: 0)",
+      "id": 1798838006206.8765,
+      "time": "9:13:26 PM",
+      "msg": "Success (Raw: 8, Accepted: 0)",
       "type": "success",
       "name": "IDSA"
     },
     {
-      "id": 1798750188976.4617,
-      "time": "8:49:48 PM",
+      "id": 1798838006206.3716,
+      "time": "9:13:26 PM",
       "msg": "Querying: HAS",
       "type": "info",
       "name": "HAS"
     },
     {
-      "id": 1798750189083.6033,
-      "time": "8:49:49 PM",
-      "msg": "Success (Raw: 10, Accepted: 1)",
+      "id": 1798838006332.9834,
+      "time": "9:13:26 PM",
+      "msg": "Success (Raw: 7, Accepted: 0)",
       "type": "success",
       "name": "STIKO"
     },
     {
-      "id": 1798750189083.3284,
-      "time": "8:49:49 PM",
+      "id": 1798838006332.1658,
+      "time": "9:13:26 PM",
       "msg": "Querying: France PH",
       "type": "info",
       "name": "France PH"
     },
     {
-      "id": 1798750189167.3574,
-      "time": "8:49:49 PM",
-      "msg": "Success (Raw: 8, Accepted: 0)",
+      "id": 1798838006486.391,
+      "time": "9:13:26 PM",
+      "msg": "Success (Raw: 7, Accepted: 0)",
       "type": "success",
       "name": "HAS"
     },
     {
-      "id": 1798750189167.208,
-      "time": "8:49:49 PM",
+      "id": 1798838006486.633,
+      "time": "9:13:26 PM",
       "msg": "Querying: Gavi",
       "type": "info",
       "name": "Gavi"
     },
     {
-      "id": 1798750189414.801,
-      "time": "8:49:49 PM",
+      "id": 1798838006569.0984,
+      "time": "9:13:26 PM",
       "msg": "Success (Raw: 1, Accepted: 0)",
       "type": "success",
       "name": "France PH"
     },
     {
-      "id": 1798750189414.3713,
-      "time": "8:49:49 PM",
+      "id": 1798838006569.1167,
+      "time": "9:13:26 PM",
       "msg": "Querying: CEPI",
       "type": "info",
       "name": "CEPI"
     },
     {
-      "id": 1798750189470.5369,
-      "time": "8:49:49 PM",
-      "msg": "Success (Raw: 14, Accepted: 14)",
+      "id": 1798838006723.8904,
+      "time": "9:13:26 PM",
+      "msg": "Success (Raw: 11, Accepted: 11)",
       "type": "success",
       "name": "Gavi"
     },
     {
-      "id": 1798750189470.761,
-      "time": "8:49:49 PM",
+      "id": 1798838006723.0618,
+      "time": "9:13:26 PM",
       "msg": "Querying: International Vaccine Institute",
       "type": "info",
       "name": "International Vaccine Institute"
     },
     {
-      "id": 1798750189544.6355,
-      "time": "8:49:49 PM",
-      "msg": "Success (Raw: 0, Accepted: 0)",
+      "id": 1798838006824.3857,
+      "time": "9:13:26 PM",
+      "msg": "Success (Raw: 1, Accepted: 0)",
       "type": "success",
       "name": "CEPI"
     },
     {
-      "id": 1798750189544.6904,
-      "time": "8:49:49 PM",
+      "id": 1798838006824.0212,
+      "time": "9:13:26 PM",
       "msg": "Querying: Sabin Vaccine Institute",
       "type": "info",
       "name": "Sabin Vaccine Institute"
     },
     {
-      "id": 1798750189713.1885,
-      "time": "8:49:49 PM",
+      "id": 1798838006999.438,
+      "time": "9:13:26 PM",
       "msg": "Success (Raw: 1, Accepted: 1)",
       "type": "success",
       "name": "International Vaccine Institute"
     },
     {
-      "id": 1798750189713.4578,
-      "time": "8:49:49 PM",
+      "id": 1798838006999.3918,
+      "time": "9:13:26 PM",
       "msg": "Querying: PATH",
       "type": "info",
       "name": "PATH"
     },
     {
-      "id": 1798750189798.7595,
-      "time": "8:49:49 PM",
+      "id": 1798838007123.149,
+      "time": "9:13:27 PM",
       "msg": "Success (Raw: 1, Accepted: 1)",
       "type": "success",
       "name": "Sabin Vaccine Institute"
     },
     {
-      "id": 1798750189798.616,
-      "time": "8:49:49 PM",
+      "id": 1798838007123.354,
+      "time": "9:13:27 PM",
       "msg": "Querying: UNICEF",
       "type": "info",
       "name": "UNICEF"
     },
     {
-      "id": 1798750190052.112,
-      "time": "8:49:50 PM",
-      "msg": "Success (Raw: 3, Accepted: 0)",
+      "id": 1798838007168.6516,
+      "time": "9:13:27 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "PATH"
     },
     {
-      "id": 1798750190052.8818,
-      "time": "8:49:50 PM",
+      "id": 1798838007168.1016,
+      "time": "9:13:27 PM",
       "msg": "Querying: Gates Foundation",
       "type": "info",
       "name": "Gates Foundation"
     },
     {
-      "id": 1798750190187.7158,
-      "time": "8:49:50 PM",
-      "msg": "Success (Raw: 100, Accepted: 4)",
+      "id": 1798838007393.3892,
+      "time": "9:13:27 PM",
+      "msg": "Success (Raw: 21, Accepted: 0)",
       "type": "success",
-      "name": "UNICEF"
+      "name": "Gates Foundation"
     },
     {
-      "id": 1798750190187.4219,
-      "time": "8:49:50 PM",
+      "id": 1798838007394.029,
+      "time": "9:13:27 PM",
       "msg": "Querying: UNMC",
       "type": "info",
       "name": "UNMC"
     },
     {
-      "id": 1798750190225.9512,
-      "time": "8:49:50 PM",
-      "msg": "Success (Raw: 17, Accepted: 0)",
+      "id": 1798838007576.7825,
+      "time": "9:13:27 PM",
+      "msg": "Success (Raw: 100, Accepted: 3)",
       "type": "success",
-      "name": "Gates Foundation"
+      "name": "UNICEF"
     },
     {
-      "id": 1798750190225.0762,
-      "time": "8:49:50 PM",
+      "id": 1798838007576.761,
+      "time": "9:13:27 PM",
       "msg": "Querying: Your Local Epidemiologist",
       "type": "info",
       "name": "Your Local Epidemiologist"
     },
     {
-      "id": 1798750190343.1675,
-      "time": "8:49:50 PM",
-      "msg": "Success (Raw: 3, Accepted: 0)",
+      "id": 1798838007587.3657,
+      "time": "9:13:27 PM",
+      "msg": "Success (Raw: 2, Accepted: 0)",
       "type": "success",
       "name": "UNMC"
     },
     {
-      "id": 1798750190343.751,
-      "time": "8:49:50 PM",
+      "id": 1798838007587.8665,
+      "time": "9:13:27 PM",
       "msg": "Querying: ScienceDaily",
       "type": "info",
       "name": "ScienceDaily"
     },
     {
-      "id": 1798750190392.4058,
-      "time": "8:49:50 PM",
-      "msg": "Success (Raw: 1, Accepted: 0)",
+      "id": 1798838007794.3857,
+      "time": "9:13:27 PM",
+      "msg": "Success (Raw: 4, Accepted: 0)",
       "type": "success",
-      "name": "Your Local Epidemiologist"
+      "name": "ScienceDaily"
     },
     {
-      "id": 1798750190392.1016,
-      "time": "8:49:50 PM",
+      "id": 1798838007794.4802,
+      "time": "9:13:27 PM",
       "msg": "Querying: MedicalXpress",
       "type": "info",
       "name": "MedicalXpress"
     },
     {
-      "id": 1798750190511.4211,
-      "time": "8:49:50 PM",
-      "msg": "Success (Raw: 5, Accepted: 0)",
+      "id": 1798838007957.8516,
+      "time": "9:13:27 PM",
+      "msg": "Success (Raw: 2, Accepted: 1)",
       "type": "success",
-      "name": "ScienceDaily"
+      "name": "Your Local Epidemiologist"
     },
     {
-      "id": 1798750190511.6914,
-      "time": "8:49:50 PM",
+      "id": 1798838007957.4438,
+      "time": "9:13:27 PM",
       "msg": "Querying: EurekAlert",
       "type": "info",
       "name": "EurekAlert"
     },
     {
-      "id": 1798750190680.6033,
-      "time": "8:49:50 PM",
-      "msg": "Success (Raw: 100, Accepted: 3)",
+      "id": 1798838008125.4363,
+      "time": "9:13:28 PM",
+      "msg": "Success (Raw: 100, Accepted: 4)",
       "type": "success",
       "name": "MedicalXpress"
     },
     {
-      "id": 1798750190680.927,
-      "time": "8:49:50 PM",
+      "id": 1798838008126.7268,
+      "time": "9:13:28 PM",
       "msg": "Querying: AlphaGalileo",
       "type": "info",
       "name": "AlphaGalileo"
     },
     {
-      "id": 1798750190750.4932,
-      "time": "8:49:50 PM",
-      "msg": "Success (Raw: 43, Accepted: 1)",
+      "id": 1798838008210.681,
+      "time": "9:13:28 PM",
+      "msg": "Success (Raw: 40, Accepted: 1)",
       "type": "success",
       "name": "EurekAlert"
     },
     {
-      "id": 1798750190750.3608,
-      "time": "8:49:50 PM",
+      "id": 1798838008211.5767,
+      "time": "9:13:28 PM",
       "msg": "Querying: STAT News",
       "type": "info",
       "name": "STAT News"
     },
     {
-      "id": 1798750190844.057,
-      "time": "8:49:50 PM",
-      "msg": "Success (Raw: 1, Accepted: 0)",
+      "id": 1798838008297.0203,
+      "time": "9:13:28 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "AlphaGalileo"
     },
     {
-      "id": 1798750190844.172,
-      "time": "8:49:50 PM",
+      "id": 1798838008297.033,
+      "time": "9:13:28 PM",
       "msg": "Querying: ONT",
       "type": "info",
       "name": "ONT"
     },
     {
-      "id": 1798750190963.9521,
-      "time": "8:49:50 PM",
-      "msg": "Success (Raw: 28, Accepted: 2)",
+      "id": 1798838008431.6199,
+      "time": "9:13:28 PM",
+      "msg": "Success (Raw: 23, Accepted: 1)",
       "type": "success",
       "name": "STAT News"
     },
     {
-      "id": 1798750190963.8933,
-      "time": "8:49:50 PM",
+      "id": 1798838008431.3857,
+      "time": "9:13:28 PM",
       "msg": "Querying: Health Policy Watch",
       "type": "info",
       "name": "Health Policy Watch"
     },
     {
-      "id": 1798750190993.2175,
-      "time": "8:49:50 PM",
+      "id": 1798838008493.5881,
+      "time": "9:13:28 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "ONT"
     },
     {
-      "id": 1798750190993.2378,
-      "time": "8:49:50 PM",
+      "id": 1798838008493.2324,
+      "time": "9:13:28 PM",
       "msg": "Querying: BioPharma Dive",
       "type": "info",
       "name": "BioPharma Dive"
     },
     {
-      "id": 1798750191102.498,
-      "time": "8:49:51 PM",
-      "msg": "Success (Raw: 0, Accepted: 0)",
+      "id": 1798838008686.7202,
+      "time": "9:13:28 PM",
+      "msg": "Success (Raw: 13, Accepted: 1)",
       "type": "success",
-      "name": "Health Policy Watch"
+      "name": "BioPharma Dive"
     },
     {
-      "id": 1798750191102.2114,
-      "time": "8:49:51 PM",
+      "id": 1798838008687.6738,
+      "time": "9:13:28 PM",
       "msg": "Querying: Endpoints News",
       "type": "info",
       "name": "Endpoints News"
     },
     {
-      "id": 1798750191196.094,
-      "time": "8:49:51 PM",
-      "msg": "Success (Raw: 15, Accepted: 2)",
-      "type": "success",
-      "name": "BioPharma Dive"
-    },
-    {
-      "id": 1798750191196.4746,
-      "time": "8:49:51 PM",
-      "msg": "Querying: Fierce Pharma",
-      "type": "info",
-      "name": "Fierce Pharma"
-    },
-    {
-      "id": 1798750191253.7358,
-      "time": "8:49:51 PM",
+      "id": 1798838008857.7546,
+      "time": "9:13:28 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "Endpoints News"
     },
     {
-      "id": 1798750191253.565,
-      "time": "8:49:51 PM",
+      "id": 1798838008857.166,
+      "time": "9:13:28 PM",
+      "msg": "Querying: Fierce Pharma",
+      "type": "info",
+      "name": "Fierce Pharma"
+    },
+    {
+      "id": 1798838008890.856,
+      "time": "9:13:28 PM",
+      "msg": "Success (Raw: 0, Accepted: 0)",
+      "type": "success",
+      "name": "Health Policy Watch"
+    },
+    {
+      "id": 1798838008891.9688,
+      "time": "9:13:28 PM",
       "msg": "Querying: Medscape News",
       "type": "info",
       "name": "Medscape News"
     },
     {
-      "id": 1798750191374.6868,
-      "time": "8:49:51 PM",
-      "msg": "Success (Raw: 7, Accepted: 1)",
+      "id": 1798838009073.7615,
+      "time": "9:13:29 PM",
+      "msg": "Success (Raw: 6, Accepted: 1)",
       "type": "success",
       "name": "Fierce Pharma"
     },
     {
-      "id": 1798750191374.4656,
-      "time": "8:49:51 PM",
+      "id": 1798838009073.5059,
+      "time": "9:13:29 PM",
       "msg": "Querying: GSK",
       "type": "info",
       "name": "GSK"
     },
     {
-      "id": 1798750191562.2883,
-      "time": "8:49:51 PM",
-      "msg": "Success (Raw: 44, Accepted: 1)",
+      "id": 1798838009133.3794,
+      "time": "9:13:29 PM",
+      "msg": "Success (Raw: 33, Accepted: 1)",
       "type": "success",
       "name": "Medscape News"
     },
     {
-      "id": 1798750191562.7449,
-      "time": "8:49:51 PM",
+      "id": 1798838009133.7715,
+      "time": "9:13:29 PM",
       "msg": "Querying: Sanofi",
       "type": "info",
       "name": "Sanofi"
     },
     {
-      "id": 1798750191869.6848,
-      "time": "8:49:51 PM",
-      "msg": "Success (Raw: 100, Accepted: 10)",
-      "type": "success",
-      "name": "GSK"
-    },
-    {
-      "id": 1798750191869.9065,
-      "time": "8:49:51 PM",
-      "msg": "Querying: Merck",
-      "type": "info",
-      "name": "Merck"
-    },
-    {
-      "id": 1798750191935.8008,
-      "time": "8:49:51 PM",
+      "id": 1798838009497.8064,
+      "time": "9:13:29 PM",
       "msg": "Success (Raw: 100, Accepted: 1)",
       "type": "success",
       "name": "Sanofi"
     },
     {
-      "id": 1798750191935.0762,
-      "time": "8:49:51 PM",
+      "id": 1798838009498.1003,
+      "time": "9:13:29 PM",
+      "msg": "Querying: Merck",
+      "type": "info",
+      "name": "Merck"
+    },
+    {
+      "id": 1798838009562.3477,
+      "time": "9:13:29 PM",
+      "msg": "Success (Raw: 100, Accepted: 11)",
+      "type": "success",
+      "name": "GSK"
+    },
+    {
+      "id": 1798838009562.8196,
+      "time": "9:13:29 PM",
       "msg": "Querying: Pfizer",
       "type": "info",
       "name": "Pfizer"
     },
     {
-      "id": 1798750192119.2952,
-      "time": "8:49:52 PM",
+      "id": 1798838009754.9685,
+      "time": "9:13:29 PM",
       "msg": "Success (Raw: 17, Accepted: 0)",
       "type": "success",
-      "name": "Pfizer"
+      "name": "Merck"
     },
     {
-      "id": 1798750192119.5415,
-      "time": "8:49:52 PM",
+      "id": 1798838009754.0698,
+      "time": "9:13:29 PM",
       "msg": "Querying: BioNTech",
       "type": "info",
       "name": "BioNTech"
     },
     {
-      "id": 1798750192124.5825,
-      "time": "8:49:52 PM",
+      "id": 1798838009764.7815,
+      "time": "9:13:29 PM",
       "msg": "Success (Raw: 11, Accepted: 0)",
       "type": "success",
-      "name": "Merck"
+      "name": "Pfizer"
     },
     {
-      "id": 1798750192125.9739,
-      "time": "8:49:52 PM",
+      "id": 1798838009764.9043,
+      "time": "9:13:29 PM",
       "msg": "Querying: Moderna",
       "type": "info",
       "name": "Moderna"
     },
     {
-      "id": 1798750192256.8271,
-      "time": "8:49:52 PM",
+      "id": 1798838009922.5852,
+      "time": "9:13:29 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "BioNTech"
     },
     {
-      "id": 1798750192256.2622,
-      "time": "8:49:52 PM",
+      "id": 1798838009922.3928,
+      "time": "9:13:29 PM",
       "msg": "Querying: AstraZeneca",
       "type": "info",
       "name": "AstraZeneca"
     },
     {
-      "id": 1798750192445.518,
-      "time": "8:49:52 PM",
+      "id": 1798838010009.916,
+      "time": "9:13:30 PM",
       "msg": "Success (Raw: 3, Accepted: 0)",
       "type": "success",
       "name": "Moderna"
     },
     {
-      "id": 1798750192445.0664,
-      "time": "8:49:52 PM",
+      "id": 1798838010010.952,
+      "time": "9:13:30 PM",
       "msg": "Querying: Novavax",
       "type": "info",
       "name": "Novavax"
     },
     {
-      "id": 1798750192498.9255,
-      "time": "8:49:52 PM",
-      "msg": "Success (Raw: 7, Accepted: 1)",
+      "id": 1798838010101.5203,
+      "time": "9:13:30 PM",
+      "msg": "Success (Raw: 4, Accepted: 0)",
       "type": "success",
       "name": "AstraZeneca"
     },
     {
-      "id": 1798750192498.3977,
-      "time": "8:49:52 PM",
+      "id": 1798838010101.2085,
+      "time": "9:13:30 PM",
       "msg": "Querying: Serum Institute",
       "type": "info",
       "name": "Serum Institute"
     },
     {
-      "id": 1798750192589.5337,
-      "time": "8:49:52 PM",
+      "id": 1798838010169.656,
+      "time": "9:13:30 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "Novavax"
     },
     {
-      "id": 1798750192639.7776,
-      "time": "8:49:52 PM",
+      "id": 1798838010288.3665,
+      "time": "9:13:30 PM",
       "msg": "Success (Raw: 0, Accepted: 0)",
       "type": "success",
       "name": "Serum Institute"
     },
     {
-      "id": 1798750192639.1553,
-      "time": "8:49:52 PM",
+      "id": 1798838010288.7444,
+      "time": "9:13:30 PM",
       "msg": "Checking for AI files in: /home/runner/work/Josh-Dashboard/Josh-Dashboard/ai_inputs",
       "type": "info",
       "name": "ChatGPT"
     },
     {
-      "id": 1798750192639.7952,
-      "time": "8:49:52 PM",
+      "id": 1798838010288.3657,
+      "time": "9:13:30 PM",
       "msg": "AI folder does not exist at /home/runner/work/Josh-Dashboard/Josh-Dashboard/ai_inputs",
       "type": "info",
       "name": "ChatGPT"
     },
     {
-      "id": 1798750192647.5034,
-      "time": "8:49:52 PM",
-      "msg": "Pipeline Complete: Extracted 180 unique signals.",
+      "id": 1798838010300.0068,
+      "time": "9:13:30 PM",
+      "msg": "Pipeline Complete: Extracted 150 unique signals.",
       "type": "success",
       "name": "System"
     }
@@ -7627,10 +6607,10 @@
     "completed": 111,
     "successful": 110,
     "failed": 1,
-    "rawFetched": 1697,
-    "rejectedOld": 390,
-    "rejectedScore0": 1101,
-    "accepted": 206,
-    "dedupedUnique": 180
+    "rawFetched": 1585,
+    "rejectedOld": 412,
+    "rejectedScore0": 1003,
+    "accepted": 170,
+    "dedupedUnique": 150
   }
 }
